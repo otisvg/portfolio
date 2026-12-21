@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2026-12-20T02:10:35.834Z",
+  "fetchedAt": "2026-12-21T02:12:08.838Z",
   "blocked": true,
   "searchComplete": false,
   "errors": [
-    "blocked (429) on \"Frontend Engineer\" / Abu Dhabi, United Arab Emirates"
+    "blocked (429) on \"Senior Frontend Engineer\" / Dubai, United Arab Emirates"
   ],
-  "count": 352,
-  "seenThisRun": 73,
+  "count": 347,
+  "seenThisRun": 10,
   "adsRead": 0,
   "statusCounts": {
-    "new": 34,
-    "active": 197,
-    "filtered": 32,
-    "gone": 89
+    "active": 231,
+    "new": 1,
+    "filtered": 31,
+    "gone": 84
   },
   "jobs": [
     {
@@ -29,7 +29,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4504378455",
@@ -45,7 +45,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4503498519",
@@ -59,7 +59,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503498519/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-21T02:12:08.838Z",
       "filterReason": null,
       "status": "active"
     },
@@ -77,7 +77,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4503463415",
@@ -92,6 +92,22 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503463415/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
+      "filterReason": null,
+      "status": "active"
+    },
+    {
+      "id": "4503395811",
+      "title": "Mobile and Web Developer (React Native and React.js) for our Banking client in Dubai",
+      "company": "Optimum Solutions Pte Ltd",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-20",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503395811/",
+      "firstSeen": "2026-12-21T02:12:08.838Z",
+      "lastSeen": "2026-12-21T02:12:08.838Z",
       "filterReason": null,
       "status": "new"
     },
@@ -125,7 +141,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4503044711",
@@ -139,7 +155,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503044711/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-21T02:12:08.838Z",
       "filterReason": null,
       "status": "active"
     },
@@ -174,7 +190,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4502670560",
@@ -190,7 +206,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4502665696",
@@ -206,7 +222,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4502628633",
@@ -239,7 +255,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4502500854",
@@ -256,7 +272,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4502420785",
@@ -272,7 +288,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4502363407",
@@ -288,7 +304,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4502345858",
@@ -303,7 +319,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502345858/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-21T02:12:08.838Z",
       "filterReason": null,
       "status": "active"
     },
@@ -322,7 +338,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502304123/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-21T02:12:08.838Z",
       "filterReason": null,
       "status": "active"
     },
@@ -372,7 +388,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501982099",
@@ -388,7 +404,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501939898",
@@ -404,7 +420,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501919269",
@@ -420,7 +436,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501912974",
@@ -453,7 +469,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501904605",
@@ -485,7 +501,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501684739",
@@ -501,7 +517,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501682296",
@@ -519,7 +535,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501673939",
@@ -551,7 +567,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501473836",
@@ -567,7 +583,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501466899",
@@ -583,7 +599,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501466012",
@@ -599,7 +615,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501340221",
@@ -631,7 +647,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4500990030",
@@ -649,7 +665,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4500973709",
@@ -665,7 +681,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4500961818",
@@ -679,7 +695,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500961818/",
       "firstSeen": "2026-12-15T02:15:15.342Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-21T02:12:08.838Z",
       "filterReason": null,
       "status": "active"
     },
@@ -699,7 +715,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4500789309",
@@ -750,7 +766,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500421433/",
       "firstSeen": "2026-12-10T02:16:08.973Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-21T02:12:08.838Z",
       "filterReason": null,
       "status": "active"
     },
@@ -769,7 +785,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4500244962",
@@ -785,7 +801,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500244962/",
       "firstSeen": "2026-12-10T02:16:08.973Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-21T02:12:08.838Z",
       "filterReason": null,
       "status": "active"
     },
@@ -803,7 +819,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4500136166",
@@ -924,7 +940,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4499589868/",
       "firstSeen": "2026-12-14T02:15:37.240Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-21T02:12:08.838Z",
       "filterReason": null,
       "status": "active"
     },
@@ -991,7 +1007,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4499156142",
@@ -3007,7 +3023,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4495020049",
@@ -3300,7 +3316,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4494614293",
@@ -3522,7 +3538,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4494497140/",
       "firstSeen": "2026-11-27T02:12:52.357Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-21T02:12:08.838Z",
       "filterReason": null,
       "status": "active"
     },
@@ -3887,7 +3903,7 @@
       "firstSeen": "2026-12-20T02:10:35.834Z",
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4493175983",
@@ -4560,22 +4576,6 @@
       "status": "gone"
     },
     {
-      "id": "4491380720",
-      "title": "Full Stack Engineer",
-      "company": "LNKD",
-      "location": "Dubai, United Arab Emirates",
-      "posted": "2026-11-19",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4491380720/",
-      "firstSeen": "2026-11-20T02:12:35.220Z",
-      "lastSeen": "2026-11-20T02:12:35.220Z",
-      "filterReason": null,
-      "status": "gone"
-    },
-    {
       "id": "4491280391",
       "title": "AI Full-Stack Engineer Graduate Corporate Service System - Frontend - 2027 Start",
       "company": "TALENTMATE",
@@ -4592,22 +4592,6 @@
       "lastSeen": "2026-11-23T02:14:23.710Z",
       "filterReason": "title matches \"Graduate\"",
       "status": "filtered"
-    },
-    {
-      "id": "4491037147",
-      "title": "Senior Technical Software Engineer Frontend Engineering",
-      "company": "TALENTMATE",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-13",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4491037147/",
-      "firstSeen": "2026-11-19T02:12:52.835Z",
-      "lastSeen": "2026-11-20T02:12:35.220Z",
-      "filterReason": null,
-      "status": "gone"
     },
     {
       "id": "4490979365",
@@ -4815,24 +4799,6 @@
       },
       "detailsFetchedAt": "2026-11-13T02:11:06.029Z",
       "status": "active"
-    },
-    {
-      "id": "4490346559",
-      "title": "Java Software Engineer",
-      "company": "Pyramid Consulting, Inc",
-      "location": "Dubai, United Arab Emirates",
-      "posted": "2026-11-12",
-      "salary": "",
-      "queries": [
-        "Full Stack Developer Node.js | Dubai, United Arab Emirates",
-        "Senior Frontend Engineer | Dubai, United Arab Emirates",
-        "Senior Full Stack Engineer | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4490346559/",
-      "firstSeen": "2026-11-13T02:11:06.029Z",
-      "lastSeen": "2026-11-20T02:12:35.220Z",
-      "filterReason": "title matches \"Java\"",
-      "status": "filtered"
     },
     {
       "id": "4490339833",
@@ -5045,35 +5011,6 @@
         "Seniority level": "Not Applicable",
         "Employment type": "Full-time",
         "Industries": "Education"
-      },
-      "detailsFetchedAt": "2026-11-18T02:13:01.040Z",
-      "status": "gone"
-    },
-    {
-      "id": "4489727100",
-      "title": "Full Stack Developer – FinTech",
-      "company": "Al Salah Holding",
-      "location": "Dubai, United Arab Emirates",
-      "posted": "2026-11-16",
-      "salary": "",
-      "queries": [
-        "Senior Full Stack Engineer | United Arab Emirates",
-        "Full Stack Developer Node.js | Dubai, United Arab Emirates",
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4489727100/",
-      "firstSeen": "2026-11-18T02:13:01.040Z",
-      "lastSeen": "2026-11-21T02:12:05.019Z",
-      "filterReason": null,
-      "description": "Job Duties & Responsibilities:\n\n\n\n\nDesign and develop scalable FinTech / financial software from concept to production.\nBuild responsive and user-friendly applications using Vite, React, TypeScript, and Tailwind CSS.\nDevelop backend functionality using Supabase, including Postgres, Authentication, and Row-Level Security (RLS).\nDesign secure database structures, relationships, queries, and business logic using PostgreSQL.\nImplement secure authentication, authorization, role-based access, and data protection.\nDevelop REST APIs and third-party integrations with financial and business systems.\nWork closely with management to understand financial workflows and convert business requirements into practical software solutions.\nEnsure application security, accuracy, performance, and scalability.\nTest, troubleshoot, debug, and continuously improve the platform.\nMaintain clean, scalable, and well-documented code and contribute to system architecture and deployment.\n\n\n\n\nJob Qualifications:\n\n4+ years of Full Stack Development experience, preferably with experience building financial or business software.\nStrong hands-on experience with React.js, TypeScript, Vite, and Tailwind CSS.\nStrong experience with Supabase, including Postgres, Auth, and Row-Level Security (RLS).\nStrong knowledge of PostgreSQL and relational database design.\nExperience with REST APIs and third-party integrations.\nGood understanding of application security, authentication, authorization, and data protection.\nExperience with Git and modern software development practices.",
-      "postedAgo": "1 day ago",
-      "applicants": "Over 200 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Entry level",
-        "Employment type": "Full-time",
-        "Industries": "Holding Companies"
       },
       "detailsFetchedAt": "2026-11-18T02:13:01.040Z",
       "status": "gone"
@@ -5445,34 +5382,6 @@
       "status": "gone"
     },
     {
-      "id": "4488496865",
-      "title": "Senior Mobile Systems Engineer (Flutter & Agentic AI)",
-      "company": "The Greater Change",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-07",
-      "salary": "",
-      "queries": [
-        "Lead Engineer JavaScript | United Arab Emirates",
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488496865/",
-      "firstSeen": "2026-11-14T02:12:59.358Z",
-      "lastSeen": "2026-11-20T02:12:35.220Z",
-      "filterReason": null,
-      "description": "About The Client\n\nOur client is a Dubai-based real estate and hospitality developer creating technology-led, design-driven communities. They combine smart living systems, ambient AI and longevity-focused environments in every project. Digital innovation sits at the core of their customer experience and long-term vision. They are now building a next-generation mobile ecosystem to connect residents, services and intelligent agents.\n\nRole Overview\n\nWe are looking for a Senior Mobile Systems Engineer who views mobile development not just as \"building screens,\" but as architecting the primary interface for Agentic Intelligence. You will build a high-performance Super App that seamlessly integrates financial services, identity and ambient AI.\n\nThis is a hybrid role requiring deep Flutter expertise and strong Backend engineering skills. You will lead the transition from static, menu-driven interfaces to Agentic UIs that leverage Voice (TTS/STT), Vision and Generative UI patterns to anticipate and serve user needs.\n\nKey Responsibilities\n\n\nSuper App Orchestration\nArchitect and maintain a scalable Flutter codebase capable of hosting multiple \"mini-apps\" (Fintech, Lifestyle, Identity) within a single ecosystem\nImplement complex user lifecycles, including SSO (Single Sign-On), multi-factor authentication and tiered KYC (Know Your Customer) workflows\nLead the integration of multi-provider Payment Systems (Apple/Google Pay, Stripe and direct banking APIs)\nAgentic & Conversational Interfaces\nDesign and build Agentic Interfaces where the UI dynamically adapts based on AI-inferred user intent (GenUI)\nImplement low-latency, streaming TTS (Text-to-Speech) and STT (Speech-to-Text) systems for ambient and voice-first interactions\nIntegrate mobile-side AI agents that can perform actions on behalf of the user across different modules of the Super App\nFullstack Engineering\nDevelop and optimise high-concurrency Backend APIs (Python/Node.js/Go) that power the mobile experience\nDesign secure data synchronisation patterns for offline-first capabilities and real-time state management\nManage infrastructure for mobile-specific needs, such as push notification orchestration and OTA (Over-The-Air) updates\nPerformance & Security\nEnsure the Super App maintains a 60fps+ performance profile even with heavy AI and media processing\nImplement rigorous security standards for handling sensitive financial and identity data (biometrics, secure enclave, encrypted storage)\n\n\nRequirements\n\nTechnical Requirements\n\n\nMobile Framework: Flutter (Expert), Dart, Platform Channels (Swift/Kotlin)\nAI Integration: TTS/STT (Whisper, ElevenLabs, Google Cloud Speech), OpenAI/Claude SDKs\nSuper App Features: SSO (OAuth2, OpenID Connect), KYC (Sumsub, Jumio), Payments (Stripe, Adyen)\nBackend: Python (FastAPI/Django) or Node.js, REST/GraphQL, WebSockets\nState Management: Riverpod, Bloc or Signals\nDevOps / Mobile Ops: CI/CD (GitHub Actions, Fastlane), App Store/Play Store automation\nSecurity: JWT, OAuth2, Biometric Auth, ProGuard/R8, SSL Pinning\n\n\nMandatory Keywords: Flutter, Dart, Super App, Backend APIs, TTS/STT, SSO, KYC, Payments\n\nPeripheral Keywords: Swift, Kotlin, Platform Channels, Whisper, ElevenLabs, Google Cloud Speech, OpenAI, Claude, OAuth2, OpenID Connect, Sumsub, Jumio, Stripe, Adyen, Apple Pay, Google Pay, Python, FastAPI, Django, Node.js, Go, REST, GraphQL, WebSockets, Riverpod, Bloc, Signals, CI/CD, GitHub Actions, Fastlane, JWT, Biometric Auth, SSL Pinning, ProGuard, TensorFlow Lite, CoreML, Micro-frontend, GenUI, Agentic UI, Offline-First, Push Notifications\n\nThe \"Modern Take\": What We Expect\n\n\nBeyond the Grid: You don't just build lists and buttons. You think about how an AI agent can \"drive\" the UI for the user\nVoice-Native: You understand the nuances of voice UX: handling interruptions, background noise and emotional prosody in TTS\nSecurity by Design: You treat KYC and Payment flows as mission-critical infrastructure, not just API calls\nProduct Mindset: You bridge the gap between \"what is technically possible\" and \"what feels like magic for the user.\"\n\n\nPreferred Qualifications\n\n\nExperience building apps with 1M+ MAU (Monthly Active Users)\nContributions to the Flutter ecosystem (open-source packages or plugins)\nExperience with on-device ML (TensorFlow Lite, CoreML) for privacy-preserving AI features\nStrong understanding of Micro-frontend or Micro-app architectures in a mobile context\n\n\nWhy Join\n\nWe are moving past the era of \"apps as tools\" into the era of \"apps as partners.\" You will be the lead architect of this transition, building the most sophisticated mobile entry point for agentic systems in the market.\n\nBenefits\n\nCompensation & Benefits\n\n\nCompetitive Tax-Free Salary: A market-leading monthly package in AED, commensurate with experience\nPerformance Incentives: Rewards linked to quality and delivery outcomes, as per Company Internal Policy\nVisa & Medical Insurance: Full UAE visa sponsorship and comprehensive health cover\nPaid Leave: As per Company Internal Policy and UAE Labour Law\nAnnual Flight Ticket & End-of-Service Gratuity: As per UAE market practice and Labour Law\nTop-Tier Tooling: Modern hardware and cloud tools to build and test at scale\nLearning & Career Growth: Certification and conference support, with a clear path to leadership\nAutonomy & Impact: Architect the Super App from the ground up and shape how agentic AI reaches everyday users",
-      "postedAgo": "6 days ago",
-      "applicants": "91 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Associate",
-        "Employment type": "Full-time",
-        "Industries": "IT Services and IT Consulting"
-      },
-      "detailsFetchedAt": "2026-11-14T02:12:59.358Z",
-      "status": "gone"
-    },
-    {
       "id": "4488333706",
       "title": "Senior Fullstack Developer (Java / Kotlin and Angular/ Typescript)",
       "company": "deltaconX AG",
@@ -5705,36 +5614,6 @@
       },
       "detailsFetchedAt": "2026-11-06T02:13:05.338Z",
       "status": "active"
-    },
-    {
-      "id": "4486646190",
-      "title": "Lead Software Engineer",
-      "company": "Virtusa",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-07",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates",
-        "React TypeScript | United Arab Emirates",
-        "Senior Full Stack Engineer | United Arab Emirates",
-        "Lead Engineer JavaScript | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4486646190/",
-      "firstSeen": "2026-11-08T02:12:52.470Z",
-      "lastSeen": "2026-11-20T02:12:35.220Z",
-      "filterReason": null,
-      "status": "gone",
-      "detailsFetchedAt": "2026-11-14T02:12:59.358Z",
-      "description": "Job Requirements\n\nKey Responsibilities\n\n\nApplication Development: Design, build, and deploy robust cross-platform\n\n\nmobile applications using React Native and Java.\n\n\nNative Bridging: Develop custom Native Modules and Bridges in Java to\n\n\nconnect React Native with native Android APIs and third-party SDKs.\n\n\nBackend Integration: Consume and optimize secure RESTful APIs built on\n\n\nJava frameworks (Spring Boot/Microservices).\n\n\nPerformance Tuning: Diagnose, profile, and fix complex performance\n\n\nbottlenecks, memory leaks, and UI rendering issues across devices.\n\n\nUI/UX Implementation: Translate complex Figma/Adobe XD designs into pixel-\n\n\nperfect, responsive mobile screens using Flexbox and React Native components.\n\n\nState Management: Implement scalable state management architectures using\n\n\nlibraries like Redux, Redux-Saga, or Context API.\n\n\nTesting & Deployment: Write automated unit/integration tests (Jest, JUnit) and\n\n\nmanage standard mobile deployment pipelines to the Google Play Store and\n\nApple App Store.\n\nRequired Skills & Qualifications\n\nFrontend (React Native & JavaScript)\n\n\nStrong proficiency in JavaScript (ES6+) and TypeScript.\nCore understanding of React fundamentals (components, hooks, state, props,\n\n\nand lifecycle methods).\n\n\nDeep knowledge of mobile-specific hurdles: navigation (React Navigation), deep\n\n\nlinking, and offline data storage (SQLite, Realm).\n\nBackend & Native (Java)\n\n\nStrong foundation in Core Java and Object-Oriented Programming (OOP)\n\n\nprinciples.\n\n\nHands-on experience developing native Android applications or building custom\n\n\nReact Native Android Native Modules using Java/Android Studio.\n\n\nFamiliarity with the Java/Spring Boot ecosystem and architectural concepts like\n\n\nmicroservices and MVC.\n\nGeneral Engineering\n\n\nExperience with relational or non-relational databases (MySQL, PostgreSQL,\n\n\nMongoDB).\n\n\nVersion control mastery using Git (branching, merging, pull requests).\nFamiliarity with CI/CD automation pipelines for mobile builds (Fastlane,\n\n\nJenkins, or GitHub Actions).\n\n\nStrong problem-solving skills and capability to work effectively in an Agile/Scrum environment.\n\n\nPreferred Qualifications\n\n\nBachelor’s degree in Computer Science, Engineering, or a related technical field.\nKnowledge of native iOS development (Swift/Objective-C and Xcode) is a major plus.\nFamiliarity with containerization tools like Docker.\n\n\nWork Experience\n\n5-7Years",
-      "postedAgo": "6 days ago",
-      "applicants": "Over 200 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Not Applicable",
-        "Employment type": "Full-time",
-        "Industries": "IT Services and IT Consulting"
-      }
     },
     {
       "id": "4486164397",
