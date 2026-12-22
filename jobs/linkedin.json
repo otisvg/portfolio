@@ -1,20 +1,36 @@
 {
-  "fetchedAt": "2026-12-21T02:12:08.838Z",
+  "fetchedAt": "2026-12-22T02:11:15.947Z",
   "blocked": true,
   "searchComplete": false,
   "errors": [
-    "blocked (429) on \"Senior Frontend Engineer\" / Dubai, United Arab Emirates"
+    "blocked (429) on \"React TypeScript\" / United Arab Emirates"
   ],
-  "count": 347,
-  "seenThisRun": 10,
+  "count": 357,
+  "seenThisRun": 37,
   "adsRead": 0,
   "statusCounts": {
-    "active": 231,
-    "new": 1,
-    "filtered": 31,
+    "new": 7,
+    "active": 232,
+    "filtered": 34,
     "gone": 84
   },
   "jobs": [
+    {
+      "id": "4505120460",
+      "title": "Full Stack Developer, Frontend Focus",
+      "company": "InHouse",
+      "location": "Global Village, Dubai, United Arab Emirates",
+      "posted": "2026-12-22",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505120460/",
+      "firstSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "filterReason": null,
+      "status": "new"
+    },
     {
       "id": "4504385199",
       "title": "Forward Deployed Engineer",
@@ -43,9 +59,73 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4504378455/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4504024935",
+      "title": "Senior Java Full Stack Developer – eCommerce",
+      "company": "Ampstek",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "Senior Full Stack Engineer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504024935/",
+      "firstSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "filterReason": "title matches \"Java\"",
+      "status": "filtered"
+    },
+    {
+      "id": "4503677354",
+      "title": "Senior Full Stack Developer | Python, Java & React",
+      "company": "Tech Mahindra",
+      "location": "Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "Senior Full Stack Engineer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503677354/",
+      "firstSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "filterReason": "title matches \"Python\"",
+      "status": "filtered"
+    },
+    {
+      "id": "4503660533",
+      "title": "Full Stack Engineer",
+      "company": "Staff Connect UAE",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503660533/",
+      "firstSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4503643255",
+      "title": "Senior Mobile and Web Developer (React Native & React.js) - Onsite Dubai",
+      "company": "Optimum Solutions Pte Ltd",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503643255/",
+      "firstSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4503498519",
@@ -59,9 +139,25 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503498519/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-21T02:12:08.838Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4503496651",
+      "title": "Senior Flutter Engineer",
+      "company": "Digitalzone",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-17",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503496651/",
+      "firstSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4503474150",
@@ -71,11 +167,12 @@
       "posted": "2026-12-17",
       "salary": "",
       "queries": [
-        "React TypeScript | United Arab Emirates"
+        "React TypeScript | United Arab Emirates",
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503474150/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -107,9 +204,9 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503395811/",
       "firstSeen": "2026-12-21T02:12:08.838Z",
-      "lastSeen": "2026-12-21T02:12:08.838Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4503065768",
@@ -123,7 +220,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503065768/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -155,9 +252,25 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503044711/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-21T02:12:08.838Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4502854728",
+      "title": "React Native Mobile App Developer",
+      "company": "Thrifty Car Rental UAE",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502854728/",
+      "firstSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4502683832",
@@ -220,7 +333,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502665696/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -237,9 +350,25 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502628633/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4502597398",
+      "title": ".NET Full-Stack Engineer",
+      "company": "Birbal AI",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-19",
+      "salary": "",
+      "queries": [
+        "Senior Full Stack Engineer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502597398/",
+      "firstSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "filterReason": "title matches \".NET\"",
+      "status": "filtered"
     },
     {
       "id": "4502516081",
@@ -270,7 +399,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502500854/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -319,7 +448,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502345858/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-21T02:12:08.838Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -370,7 +499,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502177534/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": "title matches \"Java\"",
       "status": "filtered"
     },
@@ -467,7 +596,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501907468/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -549,7 +678,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501673939/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -713,7 +842,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500820140/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -766,7 +895,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500421433/",
       "firstSeen": "2026-12-10T02:16:08.973Z",
-      "lastSeen": "2026-12-21T02:12:08.838Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -801,7 +930,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500244962/",
       "firstSeen": "2026-12-10T02:16:08.973Z",
-      "lastSeen": "2026-12-21T02:12:08.838Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -813,11 +942,12 @@
       "posted": "2026-12-11",
       "salary": "",
       "queries": [
-        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates",
+        "Senior Full Stack Engineer | United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500162302/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -833,7 +963,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500136166/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": "title matches \"iOS\"",
       "status": "filtered"
     },
@@ -888,7 +1018,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4499979680/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -922,7 +1052,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4499773963/",
       "firstSeen": "2026-12-14T02:15:37.240Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -976,6 +1106,22 @@
       "lastSeen": "2026-12-10T02:16:08.973Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4499336395",
+      "title": "Senior Software Developer - BIM and Digital Solutions",
+      "company": "Mirage",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-09",
+      "salary": "",
+      "queries": [
+        "Senior Full Stack Engineer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4499336395/",
+      "firstSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4499264800",
@@ -1138,6 +1284,22 @@
       "lastSeen": "2026-12-20T02:10:35.834Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4498303425",
+      "title": "Lead Mobile Developer",
+      "company": "Citylink Shuttle (Dubai)",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-09",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4498303425/",
+      "firstSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4498155290",
@@ -3455,7 +3617,7 @@
       "title": "Senior Engineer - Full Stack",
       "company": "Presight",
       "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-      "posted": "2026-11-30",
+      "posted": "2026-12-21",
       "salary": "",
       "queries": [
         "Senior Full Stack Engineer | United Arab Emirates",
@@ -3463,7 +3625,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4494518536/",
       "firstSeen": "2026-12-03T02:18:53.593Z",
-      "lastSeen": "2026-12-14T02:15:37.240Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -3534,11 +3696,12 @@
         "React TypeScript | United Arab Emirates",
         "Full Stack Developer Node.js | Dubai, United Arab Emirates",
         "Lead Engineer JavaScript | United Arab Emirates",
-        "Next.js | United Arab Emirates"
+        "Next.js | United Arab Emirates",
+        "Senior Full Stack Engineer | United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4494497140/",
       "firstSeen": "2026-11-27T02:12:52.357Z",
-      "lastSeen": "2026-12-21T02:12:08.838Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
     },
@@ -4544,7 +4707,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4491539259/",
       "firstSeen": "2026-11-18T02:13:01.040Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "description": "Role\n\nAs Sokin continues to expand its global payments platform, we're building a talent pipeline of experienced Software engineers to support future hiring needs.\n\nWe are looking for a passionate Senior Engineer who wants to join our growing team, helping us to transform and scale our payments platform.\n\nThis role will involve ownership of the entire engineering lifecycle from concept to production and release, being involved primarily in backend development with contribution to the frontend as well.\n\nAs a Senior team member you will have influence with technical direction, work collaboratively with stakeholders and drive high standards for code quality and performance. To help us drive success and achieve business goals you will be responsible for designing, building, deploying and maintaining new long-term features and services that are both scalable and reliable.\n\n\n\n\nAbout Us\n\nSokin is a next-generation B2B financial services provider, enabling businesses to make and receive global payments with greater speed, lower cost, and total transparency.\n\nOur mission is simple: we’re simplifying global business - so businesses thrive wherever they choose to grow. We deliver services across:\n\n\n\n\n• Global payments and receivables\n\n• Foreign Exchange (FX)\n\n• Treasury management\n\n• Finance reconciliations\n\n\n\n\nWe are rapidly expanding, with established presence in EMEA, APAC, and North America, backed by a strong global infrastructure and industry-leading partners, we are redefining how businesses move money worldwide.\n\nOur clients span industries from sports and entertainment to logistics and travel, and our community is growing rapidly. As we continue to expand, we’re building a team of exceptional people who share our ambition to transform the future of global payments.\n\n\n\n\nKey Responsibilities:\n\nOwn the full lifecycle of software engineering, from initial design and development through deployment, monitoring, and maintenance in production.\nCollaborate with PMs, designers, and cross-functional teams to shape and refine feature requirements, ensuring alignment with business and user needs.\nLead architectural decisions, ensuring that solutions are scalable, maintainable, and aligned with industry best practices.\nDrive the operational success of features by establishing monitoring, alerting, and support processes to ensure reliability and responsiveness.\nMentor and guide junior developers, fostering a culture of ownership, accountability, and continuous improvement within the team.\nParticipate in code reviews, ensuring that team members adhere to high standards for quality, security, and performance.\nActively engage in troubleshooting and incident response to address production issues, continually learning from these experiences to improve future resilience.\nDesign, develop, and maintain full-stack applications using Python, Flask, FastAPI, AWS, Angular and SQL databases.\nOptimize application performance, troubleshoot and resolve complex technical issues.\nStay current with industry trends and emerging technologies, advocating for their application when they benefit the organization.\n\n\n\n\nRequired Qualifications:\n\nMinimum of 5 years of professional software engineering experience, with a proven track record of end-to-end feature ownership and delivery in production environments.\nFamiliarity with modern frameworks, cloud platforms, and CI/CD pipelines that support full lifecycle engineering.\nStrong ability to translate business requirements into technical solutions that are scalable and maintainable.\nExperience managing both the development and operational aspects of software, with a focus on performance, reliability, and scalability.\nExcellent communication skills with the ability to effectively collaborate across technical and non-technical stakeholders.\nA proactive mindset for identifying potential improvements, optimizations, and innovations.\nPrior experience in a senior role with responsibilities for mentoring or guiding other team members.\nBachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).\n\n\n\n\nSokin is an equal opportunities employer and committed to maintaining an inclusive work environment. As a growing global startup with bases across multiple countries, we were established on and continue to promote an agile, flexible working culture. Please reach out to discuss any accommodations you may require during the recruitment process.",
       "postedAgo": "1 day ago",
@@ -5569,7 +5732,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4486784180/",
       "firstSeen": "2026-11-12T02:12:25.968Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-11-14T02:12:59.358Z",
@@ -5630,7 +5793,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4486164397/",
       "firstSeen": "2026-11-03T02:13:20.700Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-11-04T02:11:48.393Z",
@@ -5741,7 +5904,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4485417508/",
       "firstSeen": "2026-11-03T02:13:20.700Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-11-04T02:11:48.393Z",
@@ -5841,7 +6004,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4484642867/",
       "firstSeen": "2026-11-04T02:11:48.393Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "description": "We're building the connective tissue between humans, cities, and technology: robots on the ground, live spatial intelligence, an AI companion with memory, holographic sports experiences that didn't exist a year ago. None of it works without a frontend that feels as alive as the ideas behind it, and that's where you come in.\n\nWhat we're looking for, and why\n\nWe need a senior frontend developer who can take intuitive, responsive interfaces from idea to shipped product, and who gets real satisfaction from the details that make something feel effortless to use. As our product surface grows across platforms, we need someone who can own that experience end to end, not just execute a spec.\n\nWhat you'll be working on\n\n\nDeveloping and maintaining scalable web applications using modern JavaScript frameworks (React, Vue, or Angular)\nWorking closely with designers and backend engineers to deliver cohesive, pixel-perfect experiences\nOptimizing applications for speed and scalability\nWriting clean, maintainable, well-documented code\nImplementing UI/UX best practices and accessibility standards\nTaking part in code reviews and sharing what you know with the team\nKeeping an eye on where frontend is heading and bringing good ideas back to the team\n\n\nWhat makes this role different\n\nEngineering here is flat: no layers between you and the decision, no waiting on a chain of approvals to ship something good. You'll work in person in Abu Dhabi, alongside a small, genuinely international team, often a short walk from robots that are actually deployed and being tested. What you build will be felt immediately, by real users, on real products.\n\nSkills we need\n\n\n6+ years of frontend development experience\nStrong HTML5, CSS3, and JavaScript (ES6+)\nExperience with React (preferred), Vue, or Angular\nComfort working with RESTful APIs and asynchronous data\nStrong grasp of responsive design and cross-browser compatibility\nGit and modern version control workflows\nFamiliarity with build tools like Webpack, Vite, or Parcel\n\n\nNice to have: TypeScript, testing frameworks (Jest, Cypress), experience in Agile/Scrum environments, familiarity with Figma or Sketch, a solid sense of SEO and performance fundamentals.\n\nWhat we're not looking for\n\nThis isn't a role for someone who wants a spec handed to them and nothing more, or who'd rather manage the work than build it. If you need a lot of process and structure to do your best work, or you're looking for a remote 9-to-5, this probably isn't the fit.",
       "postedAgo": "17 hours ago",
