@@ -1,20 +1,36 @@
 {
-  "fetchedAt": "2026-12-22T02:11:15.947Z",
+  "fetchedAt": "2026-12-23T02:11:26.063Z",
   "blocked": true,
   "searchComplete": false,
   "errors": [
     "blocked (429) on \"React TypeScript\" / United Arab Emirates"
   ],
-  "count": 357,
+  "count": 362,
   "seenThisRun": 37,
   "adsRead": 0,
   "statusCounts": {
-    "new": 7,
-    "active": 232,
+    "new": 6,
+    "active": 239,
     "filtered": 34,
-    "gone": 84
+    "gone": 83
   },
   "jobs": [
+    {
+      "id": "4505141161",
+      "title": "Fullstack with Automation",
+      "company": "Acme Services",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-22",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505141161/",
+      "firstSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "filterReason": null,
+      "status": "new"
+    },
     {
       "id": "4505120460",
       "title": "Full Stack Developer, Frontend Focus",
@@ -27,7 +43,23 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4505120460/",
       "firstSeen": "2026-12-22T02:11:15.947Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "filterReason": null,
+      "status": "active"
+    },
+    {
+      "id": "4504573803",
+      "title": "Software Engineer - Digital Products Development",
+      "company": "Dubai Airports",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504573803/",
+      "firstSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "new"
     },
@@ -64,6 +96,22 @@
       "status": "active"
     },
     {
+      "id": "4504307148",
+      "title": "Senior Solution Architect",
+      "company": "Dicetek LLC",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-19",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504307148/",
+      "firstSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
       "id": "4504024935",
       "title": "Senior Java Full Stack Developer – eCommerce",
       "company": "Ampstek",
@@ -75,7 +123,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4504024935/",
       "firstSeen": "2026-12-22T02:11:15.947Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": "title matches \"Java\"",
       "status": "filtered"
     },
@@ -91,7 +139,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503677354/",
       "firstSeen": "2026-12-22T02:11:15.947Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": "title matches \"Python\"",
       "status": "filtered"
     },
@@ -109,7 +157,7 @@
       "firstSeen": "2026-12-22T02:11:15.947Z",
       "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4503643255",
@@ -125,7 +173,7 @@
       "firstSeen": "2026-12-22T02:11:15.947Z",
       "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4503498519",
@@ -157,7 +205,7 @@
       "firstSeen": "2026-12-22T02:11:15.947Z",
       "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4503474150",
@@ -200,13 +248,30 @@
       "posted": "2026-12-20",
       "salary": "",
       "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+        "Senior Frontend Engineer | Dubai, United Arab Emirates",
+        "Senior Full Stack Engineer | United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503395811/",
       "firstSeen": "2026-12-21T02:12:08.838Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4503171181",
+      "title": "𝗙𝗿𝗼𝗻𝘁-𝗘𝗻𝗱 𝗥𝗲𝗮𝗰𝘁.𝗷𝘀 + 𝗧𝘆𝗽𝗲𝗦𝗰𝗿𝗶𝗽𝘁 𝗘𝗻𝗴𝗶𝗻𝗲𝗲𝗿 (𝗜𝗻𝘀𝗶𝗱𝗲 𝗨𝗔𝗘 𝗖𝗮𝗻𝗱𝗶𝗱𝗮𝘁𝗲 𝗢𝗻𝗹𝘆)",
+      "company": "Suadeo",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-22",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503171181/",
+      "firstSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4503065768",
@@ -220,7 +285,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503065768/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -252,9 +317,25 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503044711/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4502886462",
+      "title": "UI/UX Designer",
+      "company": "GTECH Information Technology",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502886462/",
+      "firstSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4502854728",
@@ -270,7 +351,7 @@
       "firstSeen": "2026-12-22T02:11:15.947Z",
       "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4502683832",
@@ -350,7 +431,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502628633/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -399,7 +480,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502500854/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -448,7 +529,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502345858/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -467,7 +548,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502304123/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-21T02:12:08.838Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -499,7 +580,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502177534/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": "title matches \"Java\"",
       "status": "filtered"
     },
@@ -596,7 +677,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501907468/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -612,7 +693,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501904605/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -678,9 +759,25 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501673939/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4501670790",
+      "title": "Senior AI & Data Product Builder",
+      "company": "Aventus",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-17",
+      "salary": "",
+      "queries": [
+        "Senior Full Stack Engineer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501670790/",
+      "firstSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4501669895",
@@ -706,11 +803,12 @@
       "posted": "2026-12-15",
       "salary": "",
       "queries": [
-        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates",
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501473836/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -842,7 +940,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500820140/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -895,7 +993,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500421433/",
       "firstSeen": "2026-12-10T02:16:08.973Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -930,7 +1028,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500244962/",
       "firstSeen": "2026-12-10T02:16:08.973Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -963,7 +1061,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500136166/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": "title matches \"iOS\"",
       "status": "filtered"
     },
@@ -1018,7 +1116,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4499979680/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -1052,7 +1150,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4499773963/",
       "firstSeen": "2026-12-14T02:15:37.240Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -1121,7 +1219,7 @@
       "firstSeen": "2026-12-22T02:11:15.947Z",
       "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4499264800",
@@ -1299,7 +1397,7 @@
       "firstSeen": "2026-12-22T02:11:15.947Z",
       "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4498155290",
@@ -3250,7 +3348,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4494981722/",
       "firstSeen": "2026-11-27T02:12:52.357Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-12-05T02:12:50.430Z",
@@ -3625,7 +3723,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4494518536/",
       "firstSeen": "2026-12-03T02:18:53.593Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -3701,7 +3799,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4494497140/",
       "firstSeen": "2026-11-27T02:12:52.357Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active"
     },
@@ -4707,7 +4805,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4491539259/",
       "firstSeen": "2026-11-18T02:13:01.040Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "description": "Role\n\nAs Sokin continues to expand its global payments platform, we're building a talent pipeline of experienced Software engineers to support future hiring needs.\n\nWe are looking for a passionate Senior Engineer who wants to join our growing team, helping us to transform and scale our payments platform.\n\nThis role will involve ownership of the entire engineering lifecycle from concept to production and release, being involved primarily in backend development with contribution to the frontend as well.\n\nAs a Senior team member you will have influence with technical direction, work collaboratively with stakeholders and drive high standards for code quality and performance. To help us drive success and achieve business goals you will be responsible for designing, building, deploying and maintaining new long-term features and services that are both scalable and reliable.\n\n\n\n\nAbout Us\n\nSokin is a next-generation B2B financial services provider, enabling businesses to make and receive global payments with greater speed, lower cost, and total transparency.\n\nOur mission is simple: we’re simplifying global business - so businesses thrive wherever they choose to grow. We deliver services across:\n\n\n\n\n• Global payments and receivables\n\n• Foreign Exchange (FX)\n\n• Treasury management\n\n• Finance reconciliations\n\n\n\n\nWe are rapidly expanding, with established presence in EMEA, APAC, and North America, backed by a strong global infrastructure and industry-leading partners, we are redefining how businesses move money worldwide.\n\nOur clients span industries from sports and entertainment to logistics and travel, and our community is growing rapidly. As we continue to expand, we’re building a team of exceptional people who share our ambition to transform the future of global payments.\n\n\n\n\nKey Responsibilities:\n\nOwn the full lifecycle of software engineering, from initial design and development through deployment, monitoring, and maintenance in production.\nCollaborate with PMs, designers, and cross-functional teams to shape and refine feature requirements, ensuring alignment with business and user needs.\nLead architectural decisions, ensuring that solutions are scalable, maintainable, and aligned with industry best practices.\nDrive the operational success of features by establishing monitoring, alerting, and support processes to ensure reliability and responsiveness.\nMentor and guide junior developers, fostering a culture of ownership, accountability, and continuous improvement within the team.\nParticipate in code reviews, ensuring that team members adhere to high standards for quality, security, and performance.\nActively engage in troubleshooting and incident response to address production issues, continually learning from these experiences to improve future resilience.\nDesign, develop, and maintain full-stack applications using Python, Flask, FastAPI, AWS, Angular and SQL databases.\nOptimize application performance, troubleshoot and resolve complex technical issues.\nStay current with industry trends and emerging technologies, advocating for their application when they benefit the organization.\n\n\n\n\nRequired Qualifications:\n\nMinimum of 5 years of professional software engineering experience, with a proven track record of end-to-end feature ownership and delivery in production environments.\nFamiliarity with modern frameworks, cloud platforms, and CI/CD pipelines that support full lifecycle engineering.\nStrong ability to translate business requirements into technical solutions that are scalable and maintainable.\nExperience managing both the development and operational aspects of software, with a focus on performance, reliability, and scalability.\nExcellent communication skills with the ability to effectively collaborate across technical and non-technical stakeholders.\nA proactive mindset for identifying potential improvements, optimizations, and innovations.\nPrior experience in a senior role with responsibilities for mentoring or guiding other team members.\nBachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).\n\n\n\n\nSokin is an equal opportunities employer and committed to maintaining an inclusive work environment. As a growing global startup with bases across multiple countries, we were established on and continue to promote an agile, flexible working culture. Please reach out to discuss any accommodations you may require during the recruitment process.",
       "postedAgo": "1 day ago",
@@ -5484,37 +5582,6 @@
       }
     },
     {
-      "id": "4488772327",
-      "title": "Front & Backend Developer (Senior Role)",
-      "company": "The Greater Change",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-08",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates",
-        "Senior Full Stack Engineer | United Arab Emirates",
-        "React TypeScript | United Arab Emirates",
-        "Full Stack Developer Node.js | Dubai, United Arab Emirates",
-        "Lead Engineer JavaScript | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488772327/",
-      "firstSeen": "2026-11-09T02:13:04.769Z",
-      "lastSeen": "2026-11-22T02:12:43.016Z",
-      "filterReason": null,
-      "status": "gone",
-      "detailsFetchedAt": "2026-11-13T02:11:06.029Z",
-      "description": "About The Client\n\nOur client is a Dubai-based real estate developer building technology-led, future-ready living environments. They combine design, advanced engineering and intelligent systems to create smarter homes and communities. Wellness, longevity and data-driven living sit at the core of how they build. They are now strengthening a specialist engineering team to deliver the digital platforms behind the connected home.\n\nRole Overview\n\nWe are seeking a Senior Front & Backend Developer with 12+ years of experience to architect and deliver the web platforms, APIs and dashboards that power a next-generation smart living ecosystem. You will own solutions end to end, from the user interface to the services, data and infrastructure behind it. You will work closely with the Head of Technology, the AI, mobile and product design teams, and you will set engineering standards for the wider team.\n\nIf you are a hands-on technical leader who enjoys building clean, scalable products from the ground up, this role is for you.\n\nTechnical Stack & Ecosystem\n\n\nFront End: React JS, Next.js, TypeScript, HTML5, CSS3, Tailwind CSS\nBack End: Python (FastAPI), Node.js, REST and GraphQL APIs, WebSockets\nData: PostgreSQL, Redis, DuckDB, Apache Parquet\nSmart Home & Real-Time: Home Assistant APIs, MQTT, WebSockets\nAI Integration: LLM APIs, RAG pipelines, AI-assisted development tools (Claude, Cursor)\nInfrastructure: Docker, Linux, CI/CD pipelines, cloud platforms (AWS or Azure), Proxmox VE\n\n\nKey Responsibilities\n\n\nArchitecture & Technical Leadership\nDefine the architecture, standards and best practices for the platform across front end, back end and data layers\nLead technical design reviews, code reviews and engineering decisions, and mentor developers across the team\nTranslate product and business requirements into scalable, maintainable technical solutions\nFront-End Development\nBuild high-performance, responsive web applications, dashboards and control interfaces in React and TypeScript\nCreate resident, operations and administration portals that visualize device states, telemetry and system controls in real time\nWork with the UX and Product Design team to deliver polished, accessible interfaces\nBack-End Development\nDesign and build secure, scalable APIs and services in Python and Node.js\nIntegrate smart home platforms, IoT data streams and third-party systems using MQTT, WebSockets and REST APIs\nBuild authentication, authorization and data-access layers to production-grade security standards\nData & AI Integration\nDesign relational and analytical data models, and build pipelines that ingest and serve large volumes of sensor and telemetry data\nIntegrate LLM-powered features, agents and RAG services into the platform with the AI Engineering team\nUse AI-assisted coding tools to accelerate delivery while maintaining high code quality\nDevOps, Quality & Reliability\nContainerize applications with Docker and manage CI/CD pipelines, environments and deployments\nImplement automated testing, monitoring and logging to ensure performance and uptime\nCollaborate with the Quality and Mobile Engineering teams so web and mobile experiences work as one product\n\n\nRequirements\n\nRequired Experience & Skills\n\n\nExperience: 12+ years of professional software development experience across front-end and back-end engineering, including senior or lead-level ownership of production platforms\nFront End: Expert-level React JS and TypeScript, with strong HTML, CSS and modern state management\nBack End: Deep expertise in Python (FastAPI) and/or Node.js, with proven experience designing REST APIs and microservices\nData: Strong command of relational databases (PostgreSQL) and caching (Redis), and of data modelling for performance and scale\nInfrastructure: Hands-on experience with Docker, Linux, CI/CD and cloud environments\nReal-Time Systems: Experience with WebSockets, event-driven architecture or MQTT in production\nLeadership: Proven ability to mentor developers, drive technical standards and make sound architectural decisions\nAI Tooling Fluent: Active user of AI-augmented development tools such as Claude and Cursor\n\n\nPreferred / Bonus Qualifications\n\n\nExperience with smart home, IoT, PropTech or building-management platforms, including Home Assistant\nExposure to LLM integration, RAG or agentic AI applications in production\nExperience with Kubernetes, infrastructure as code or self-hosted environments such as Proxmox VE\nBackground in real estate, hospitality, wellness or luxury consumer technology\n\n\nWhy Join Us\n\n\nState-of-the-Art Work: Build AI-native, connected living platforms at the leading edge of smart home technology\nOwnership: Real influence over architecture, tooling and engineering culture\nInnovation-First: A culture that encourages experimentation and pushes the boundaries of intelligent living\n\n\nBenefits\n\nCompensation & Benefits\n\n\nCompetitive Tax-Free Salary: A market-leading monthly package in AED, commensurate with experience\nPerformance Incentives: Rewards linked to quality and delivery outcomes, subject to Company Internal Policy\nVisa & Medical Insurance: Full UAE visa sponsorship and comprehensive health cover\nPaid Leave: As per Company Internal Policy and UAE Labour Law\nAnnual Flight Ticket & End-of-Service Gratuity: As per UAE market practice and Labour Law\nLearning & Career Growth: Certification and conference support, with a clear path to leadership",
-      "postedAgo": "4 days ago",
-      "applicants": "175 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Mid-Senior level",
-        "Employment type": "Full-time",
-        "Industries": "IT Services and IT Consulting"
-      }
-    },
-    {
       "id": "4488597890",
       "title": "Senior Full-Stack Product Engineer",
       "company": "Salt",
@@ -5732,7 +5799,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4486784180/",
       "firstSeen": "2026-11-12T02:12:25.968Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-11-14T02:12:59.358Z",
@@ -5763,7 +5830,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4486773799/",
       "firstSeen": "2026-11-06T02:13:05.338Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "description": "Job Requisition ID #\n\n26WD101877\n\nPrincipal Embedded Engineer, AI Solutions\n\nPosition Overview\n\nAutodesk Technical Advisory is seeking a highly technical and customer-focused Embedded Engineer, AI Solutions to join our new Embedded Engineering (forward-deployed engineering) team.\n\nYou will work directly alongside strategic Autodesk customers to discover high-value workflows, model the data those workflows depend on, and build the AI systems for their Design & Make workflows to enable customer’s measurable business outcomes.\n\nYou will move fluidly from understanding a customer's workflow and architecture to writing code. You will spend your weeks writing production code to build agents and orchestration, retrieval and graph services, connectors and APIs - inside customer environments, alongside customer engineers. What you ship is concrete: AI agents, MCP servers and tools, domain and semantic models, knowledge-graph extensions, retrieval and context-resolution pipelines, integrations into ERP, PLM, BIM, enterprise data platforms, and eval harnesses to move new capabilities into production.\n\nUnlike traditional project delivery, Embedded Engineering works deeply inside customer environments, connecting Autodesk technology and data with the rest of the enterprise. Insights developed through customer work will be translated into reusable agents, connectors, reference architectures, engineering patterns, and direct product feedback that shapes Autodesk's platform roadmap.\n\nThe successful candidate combines strong software and AI engineering skills with curiosity, customer empathy, business judgment, and the ability to operate independently when the problem is not yet well defined. This role is engagement-driven with travel up to 75% during active engagements, including extended periods working onsite with customers.\n\nWe encourage you to apply even if you do not believe you meet every single qualification.\n\nNot all strong candidates will meet every single qualification as listed below.  \n\nResponsibilities\n\nDiscover Workflows and Own the Outcome\n\n\nPartner with customer executives, business leaders, and technical teams to translate transformation objectives, operational KPIs, sustainability commitments, and digital initiatives into measurable, AI-enabled workflow outcomes.\nLead co-innovation with customers to find high-value workflows, decision bottlenecks, data requirements, and integration opportunities, turning ambiguous business challenges into clear technical directions.\nAnalyze end-to-end workflows across Autodesk and non-Autodesk systems to pinpoint friction, process inefficiency, data gaps, and the places where AI and agents genuinely change the economics.\nOwn technical execution end-to-end - rapid prototype through architecture, build, integration, testing, governance, production deployment guidance, and adoption - with accountability for customer impact.\nSequence the work and decide what not to build. Make explicit trade-offs between scope, speed, and durability, and defend them to both customer and Autodesk stakeholder\n\n\nMake Data and Context AI-Ready\n\n\nAssess customer data readiness - fragmented sources, ownership, quality, lineage, metadata, governance, permissioning, and integration constraints - required to support trusted AI and agentic workflows.\nStructure and connect design intent, project, product, and asset data, along with requirements, supporting evidence, approvals, decisions, and dependencies, into trusted AI-ready data and context models that enable reasoning, retrieval, and agentic action.\nDesign ontologies, semantic layers, and knowledge graphs that business users recognize and agents can act on, including entity resolution across source systems, schema mapping, and permission models that survive contact with enterprise reality.\n\n\nBuild and Ship Production AI\n\n\nDesign and build production-grade AI-enabled workflows, agents, applications, and integrations that connect Autodesk products and platform capabilities with customers' broader enterprise technology environments.\nBuild the retrieval and context layer these systems depend on - hybrid search, graph-grounded retrieval, tool interfaces, and MCP servers that expose governed enterprise context to agents safely.\nMake quality measurable. Build evaluation harnesses, golden datasets, guardrails, tracing, and observability so that agent behavior is testable before launch and monitored after it, and so that quality regressions and drift are caught in production rather than reported by users.\nApply strong engineering practices across architecture, code quality, security, permissions, reliability, observability, testing, performance, and maintainability, adapting quickly to complex and constrained customer environments.\nDefine the operating model for what you build - runbooks, ownership, escalation, and cost - and hand it over cleanly to customer teams or Autodesk services so value persists after the engagement ends.\n\n\nFeed the Product and Build Reusable IP\n\n\nAct as a frontline product discovery mechanism, translating customer learning into prioritized product requirements, platform capability gaps, roadmap recommendations, and opportunities for feature or API acceleration.\nConvert customer-specific learning into reusable Autodesk value - reference architectures, agent and MCP patterns, connectors, ontology templates, graph models, reusable code, evals, and technical playbooks - that reduces the cost of every engagement that follows.\n\n\nBuild an AI-Native Practice\n\n\nDesign, build, and operationalize the agents, workflows, and automations that make the Embedded Engineering organization itself faster and more effective, measuring success by both customer impact and scalable internal leverage. Continuously look for manual work to replace with agentic systems and reusable internal tooling.\nStay at the frontier. Maintain working knowledge of new model capabilities, agent implementation patterns, and AI product development stacks, and bring what's genuinely useful into practice.\nServe as a trusted technical advisor across the boundary - partnering with customer engineers, architects, and business leaders, and with Autodesk Sales, Customer Success, Technical Advisory, Product, and Platform teams - to unblock delivery and help teams navigate ambiguity, trade-offs, risk, and changing requirements.\n\n\nMinimum Qualifications\n\n\n6+ years building and operating production software, including 2+ in a customer-facing or embedded role (forward-deployed or founding engineer). CS/Engineering degree or equivalent hands-on experience.\nFull-stack range. Expert Python plus one of TypeScript, Java, or C# - comfortable across backend, data pipelines, integrations, and a lightweight React surface when a workflow needs one.\nCloud fluency in Azure or AWS: containers, serverless, managed data stores, and identity and networking inside customer-governed environments (e.g., infrastructure as code with Terraform, Bicep, or CloudFormation), with strong API, distributed-systems, CI/CD, and observability fundamentals.\nAgentic systems in production. You've built and run single- and multi-agent systems - tool schemas, memory, human-in-the-loop checkpoints - on a modern orchestration framework (e.g., LangGraph, LangChain, Bedrock AgentCore, etc), MCP making practical cost and latency trade-offs (e.g., model selection, caching).\nEvaluation as engineering. You build golden datasets and eval harnesses from real customer data, and you measure groundedness, task success, and retrieval quality using standard tooling (e.g., RAGAS, LangSmith, Langfuse).\nRetrieval and data readiness. You've built retrieval systems end-to-end (chunking, embeddings, hybrid search, reranking) over a vector store and can assess and fix messy enterprise data - lineage, permissions, entity resolution, schema mapping.\nKnowledge architecture for AI. You model domain semantics into AI-ready context - ontologies, semantic layers, knowledge graphs - and ground ag",
       "postedAgo": "8 hours ago",
@@ -5793,7 +5860,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4486164397/",
       "firstSeen": "2026-11-03T02:13:20.700Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-11-04T02:11:48.393Z",
@@ -5904,7 +5971,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4485417508/",
       "firstSeen": "2026-11-03T02:13:20.700Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-11-04T02:11:48.393Z",
@@ -6004,7 +6071,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4484642867/",
       "firstSeen": "2026-11-04T02:11:48.393Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "description": "We're building the connective tissue between humans, cities, and technology: robots on the ground, live spatial intelligence, an AI companion with memory, holographic sports experiences that didn't exist a year ago. None of it works without a frontend that feels as alive as the ideas behind it, and that's where you come in.\n\nWhat we're looking for, and why\n\nWe need a senior frontend developer who can take intuitive, responsive interfaces from idea to shipped product, and who gets real satisfaction from the details that make something feel effortless to use. As our product surface grows across platforms, we need someone who can own that experience end to end, not just execute a spec.\n\nWhat you'll be working on\n\n\nDeveloping and maintaining scalable web applications using modern JavaScript frameworks (React, Vue, or Angular)\nWorking closely with designers and backend engineers to deliver cohesive, pixel-perfect experiences\nOptimizing applications for speed and scalability\nWriting clean, maintainable, well-documented code\nImplementing UI/UX best practices and accessibility standards\nTaking part in code reviews and sharing what you know with the team\nKeeping an eye on where frontend is heading and bringing good ideas back to the team\n\n\nWhat makes this role different\n\nEngineering here is flat: no layers between you and the decision, no waiting on a chain of approvals to ship something good. You'll work in person in Abu Dhabi, alongside a small, genuinely international team, often a short walk from robots that are actually deployed and being tested. What you build will be felt immediately, by real users, on real products.\n\nSkills we need\n\n\n6+ years of frontend development experience\nStrong HTML5, CSS3, and JavaScript (ES6+)\nExperience with React (preferred), Vue, or Angular\nComfort working with RESTful APIs and asynchronous data\nStrong grasp of responsive design and cross-browser compatibility\nGit and modern version control workflows\nFamiliarity with build tools like Webpack, Vite, or Parcel\n\n\nNice to have: TypeScript, testing frameworks (Jest, Cypress), experience in Agile/Scrum environments, familiarity with Figma or Sketch, a solid sense of SEO and performance fundamentals.\n\nWhat we're not looking for\n\nThis isn't a role for someone who wants a spec handed to them and nothing more, or who'd rather manage the work than build it. If you need a lot of process and structure to do your best work, or you're looking for a remote 9-to-5, this probably isn't the fit.",
       "postedAgo": "17 hours ago",
@@ -6209,7 +6276,7 @@
       "title": "Full Stack Engineer (Web,Frontend Oriented) — AI Facial Recognition, Identity & Security (Fully Remote)",
       "company": "Binance",
       "location": "Al Shawamekh, Abu Dhabi Emirate, United Arab Emirates",
-      "posted": "2026-11-30",
+      "posted": "2026-12-22",
       "salary": "",
       "queries": [
         "React TypeScript | United Arab Emirates",
@@ -6219,7 +6286,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4479960196/",
       "firstSeen": "2026-10-21T07:11:51.115Z",
-      "lastSeen": "2026-12-10T02:16:08.973Z",
+      "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
       "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world.\n\nAbout The Team\n\nThe Identity & Security team owns the front door to Binance. We build and operate the registration, login, and account security experience used by every one of our 300M+ users — social login, OAuth and third-party authorization, multi-factor authentication, passkeys and FIDO2, device management, account activity, and account closure.\n\nWe are currently building an in-house AI facial recognition security product for KYC verification and user safety, replacing our existing third-party vendor solution. This is a to-C product serving hundreds of millions of users, directly impacting account security and identity verification experience at scale.\n\nOur work sits where three forces meet: enormous scale, strict security and regulatory constraints, and the reality that one extra verification step can block an attacker or lock out a legitimate user. We ship across web, mobile mini programs, and in-app webviews, and we publish the shared authentication libraries and SDKs that the rest of Binance builds on.\n\nResponsibilities\n\n\nDesign, develop, and maintain the login, registration, and account security applications across web and mobile clients\nBuild the in-house AI facial recognition security product end to end — KYC verification, liveness detection, face matching — replacing the existing third-party vendor solution\nBuild authentication capabilities end to end: passkeys / FIDO2 (WebAuthn), authenticator apps, security keys, SMS and email verification, and biometric flows\nOwn the multi-factor authentication orchestration layer — verification strategy, step-up logic, and user-level customization — balancing security strength against completion rate with measurable outcomes\nCollaborate closely with the AI algorithm team to integrate facial recognition, liveness detection, and other AI model capabilities into the product frontend and backend, building high-concurrency, low-latency online inference services\nMaintain and evolve the shared security component and logic libraries consumed by multiple product applications, and the authentication SDKs published to teams across the company; take responsibility for bundle size, initialization behavior, and backward compatibility\nDevelop and operate the Node.js server-side layer: server-side rendering, route-level authentication guards, session validation and redirects, localized routing, and first-paint performance\nBuild and refine the BFF layer — aggregating upstream security services and turning raw error codes into results the frontend can consume and users can act on\nImplement platform-specific behavior for web, mini program, and low-end device targets while keeping shared and platform-specific code cleanly separated\nDrive engineering quality: unit and end-to-end test coverage, instrumentation and observability, build and local development experience\nUse funnel and event data to find drop-off in login and verification flows, and drive optimization from evidence rather than intuition\nCollaborate closely with product, design, risk, customer support, backend, iOS, and Android teams; independently own the end-to-end design and delivery of a sub-domain such as passkeys, MFA orchestration, or facial recognition verification\n\n\nRequirements\n\n\nBachelor's or Master's degree in Computer Science, Engineering, or equivalent industry experience\n3–8 years of frontend or full stack engineering experience, including consumer-facing products taken from zero to one or evolved over multiple years\nStrong web fundamentals: HTML, CSS, JavaScript/TypeScript, browser rendering, networking, caching, and performance optimization\nDeep proficiency in React 18+ and TypeScript, with solid command of state management, data-fetching patterns, and complex multi-step form and flow orchestration\nProduction Node.js experience: server-side rendering or isomorphic applications, BFF layering, API aggregation and caching, and the ability to independently debug server-side runtime issues\nA clear methodology for modeling complex flows — authentication and verification are highly branched, stateful, interruptible, and resumable, and need to be abstracted into testable, reusable models rather than nested conditionals\nSolid engineering practice: modular architecture, component design, unit and E2E testing, CI/CD, and responsible judgment on breaking changes to shared libraries (versioning, staged rollout, rollback)\nProficient with AI-assisted development tools (Cursor / Claude Code / Copilot, etc.) with practical experience incorporating them into daily development workflows\nStrong analytical and troubleshooting skills for diagnosing production issues, compatibility problems, and performance bottlenecks independently\nFluency in Mandarin is required to be able to coordinate with overseas partners and stakeholders. Additional languages would be an advantage.\n\n\nWhy Binance\n\n\nShape the future of finance\nCollaborate with world-class talent in a user-centric global organization with a flat structure\nTackle challenging projects in a fast-paced and innovative enviornment with autonomy\nThrive in a results-driven workplace with opportunities for career growth and continuous learning\nCompetitive salary and company benefits\nRemote-first, work-from-home arrangement (may vary depending on the nature of the role and team)\n\n\nBinance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.\n\nBy submitting a job application, you acknowledge that you have read our Candidate Privacy Notice.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
       "postedAgo": "2 days ago",
