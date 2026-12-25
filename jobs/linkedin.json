@@ -1,20 +1,152 @@
 {
-  "fetchedAt": "2026-12-23T02:11:26.063Z",
+  "fetchedAt": "2026-12-25T02:11:32.815Z",
   "blocked": true,
   "searchComplete": false,
   "errors": [
-    "blocked (429) on \"React TypeScript\" / United Arab Emirates"
+    "blocked (429) on \"Lead Engineer JavaScript\" / United Arab Emirates"
   ],
-  "count": 362,
-  "seenThisRun": 37,
+  "count": 380,
+  "seenThisRun": 88,
   "adsRead": 0,
   "statusCounts": {
-    "new": 6,
-    "active": 239,
     "filtered": 34,
-    "gone": 83
+    "new": 35,
+    "active": 245,
+    "gone": 66
   },
   "jobs": [
+    {
+      "id": "4506175737",
+      "title": "Senior Software Engineer(Trading/Brokerage/ Java, C++, Node & React Js)",
+      "company": "Datamatics",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-24",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506175737/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": "title matches \"Java\"",
+      "status": "filtered"
+    },
+    {
+      "id": "4506142695",
+      "title": "Principal Software Engineer (Full Stack)",
+      "company": "CPX",
+      "location": "Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-24",
+      "salary": "",
+      "queries": [
+        "Senior Full Stack Engineer | United Arab Emirates",
+        "React TypeScript | United Arab Emirates",
+        "Next.js | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4506142695/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4505992041",
+      "title": "Staff Full Stack Software Engineer",
+      "company": "Bain & Company",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-23",
+      "salary": "",
+      "queries": [
+        "React TypeScript | United Arab Emirates",
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505992041/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4505627299",
+      "title": "E-commerce Manager",
+      "company": "Rightangled",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-23",
+      "salary": "",
+      "queries": [
+        "Shopify Developer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505627299/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4505621861",
+      "title": "Business Operation Specialist",
+      "company": "Zoomlion",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-23",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates",
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505621861/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4505432549",
+      "title": "Senior Cloud SE",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-22",
+      "salary": "",
+      "queries": [
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505432549/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4505413059",
+      "title": "Custom Applications Architect",
+      "company": "DXC Technology",
+      "location": "Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-22",
+      "salary": "",
+      "queries": [
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505413059/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4505205895",
+      "title": "Senior Java Full Stack Engineer",
+      "company": "RiskPod",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-24",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4505205895/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": "title matches \"Java\"",
+      "status": "filtered"
+    },
     {
       "id": "4505141161",
       "title": "Fullstack with Automation",
@@ -23,13 +155,17 @@
       "posted": "2026-12-22",
       "salary": "",
       "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+        "Senior Frontend Engineer | Dubai, United Arab Emirates",
+        "Senior Full Stack Engineer | United Arab Emirates",
+        "React TypeScript | United Arab Emirates",
+        "Next.js | United Arab Emirates",
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4505141161/",
       "firstSeen": "2026-12-23T02:11:26.063Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4505120460",
@@ -48,6 +184,135 @@
       "status": "active"
     },
     {
+      "id": "4504985098",
+      "title": "Frontend Developer",
+      "company": "HiredBuddy",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-24",
+      "salary": "",
+      "queries": [
+        "Senior Frontend Engineer | Dubai, United Arab Emirates",
+        "Shopify Developer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504985098/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4504874065",
+      "title": "Senior Solutions Architect",
+      "company": "MongoDB",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504874065/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4504828381",
+      "title": "Founding Marketing Manager",
+      "company": "Aleroy",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "Next.js | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504828381/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4504668078",
+      "title": "Sr Technical Implementation Specialist–FinIQ, Wealth & Equities Trading",
+      "company": "TAT IT Technolgies",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-23",
+      "salary": "",
+      "queries": [
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504668078/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4504665608",
+      "title": "AI Engineer",
+      "company": "techcarrot",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-23",
+      "salary": "",
+      "queries": [
+        "React TypeScript | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504665608/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4504653400",
+      "title": "Mendix Expert Developer",
+      "company": "MAKAMIN RECRUITMENT",
+      "location": "Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-23",
+      "salary": "",
+      "queries": [
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504653400/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4504638929",
+      "title": "Senior Product Engineer (Full Stack)",
+      "company": "Jobgether",
+      "location": "United Arab Emirates",
+      "posted": "2026-12-23",
+      "salary": "",
+      "queries": [
+        "Senior Full Stack Engineer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504638929/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4504573871",
+      "title": "Principal Engineer - Forward Deployment",
+      "company": "Core42",
+      "location": "Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "React TypeScript | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504573871/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
       "id": "4504573803",
       "title": "Software Engineer - Digital Products Development",
       "company": "Dubai Airports",
@@ -55,13 +320,14 @@
       "posted": "2026-12-21",
       "salary": "",
       "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+        "Senior Frontend Engineer | Dubai, United Arab Emirates",
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4504573803/",
       "firstSeen": "2026-12-23T02:11:26.063Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4504385199",
@@ -103,11 +369,44 @@
       "posted": "2026-12-19",
       "salary": "",
       "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
+        "Senior Frontend Engineer | Dubai, United Arab Emirates",
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4504307148/",
       "firstSeen": "2026-12-23T02:11:26.063Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "active"
+    },
+    {
+      "id": "4504214378",
+      "title": "Senior Azure Lead",
+      "company": "Birbal AI",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-24",
+      "salary": "",
+      "queries": [
+        "Senior Full Stack Engineer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504214378/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4504102163",
+      "title": "E-commerce Product Manager",
+      "company": "Parfums de Marly",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-18",
+      "salary": "",
+      "queries": [
+        "Shopify Developer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4504102163/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "new"
     },
@@ -119,13 +418,31 @@
       "posted": "2026-12-21",
       "salary": "",
       "queries": [
-        "Senior Full Stack Engineer | United Arab Emirates"
+        "Senior Full Stack Engineer | United Arab Emirates",
+        "Senior Frontend Engineer | Dubai, United Arab Emirates",
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4504024935/",
       "firstSeen": "2026-12-22T02:11:15.947Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": "title matches \"Java\"",
       "status": "filtered"
+    },
+    {
+      "id": "4503837147",
+      "title": "Web Developer",
+      "company": "Aarika Real Estate",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-23",
+      "salary": "",
+      "queries": [
+        "Shopify Developer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503837147/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4503677354",
@@ -139,7 +456,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503677354/",
       "firstSeen": "2026-12-22T02:11:15.947Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": "title matches \"Python\"",
       "status": "filtered"
     },
@@ -220,7 +537,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503474150/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -241,6 +558,22 @@
       "status": "active"
     },
     {
+      "id": "4503420762",
+      "title": "Forward Deployed Engineer",
+      "company": "Mistral",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-17",
+      "salary": "",
+      "queries": [
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503420762/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
       "id": "4503395811",
       "title": "Mobile and Web Developer (React Native and React.js) for our Banking client in Dubai",
       "company": "Optimum Solutions Pte Ltd",
@@ -253,9 +586,25 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503395811/",
       "firstSeen": "2026-12-21T02:12:08.838Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4503186944",
+      "title": "UI UX Designer",
+      "company": "Salt",
+      "location": "Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-22",
+      "salary": "",
+      "queries": [
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503186944/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4503171181",
@@ -270,6 +619,22 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503171181/",
       "firstSeen": "2026-12-23T02:11:26.063Z",
       "lastSeen": "2026-12-23T02:11:26.063Z",
+      "filterReason": null,
+      "status": "active"
+    },
+    {
+      "id": "4503152758",
+      "title": "Innovation Studios - Applied AI Architect - CSS",
+      "company": "Oracle",
+      "location": "United Arab Emirates",
+      "posted": "2026-12-22",
+      "salary": "",
+      "queries": [
+        "React TypeScript | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503152758/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "new"
     },
@@ -306,6 +671,22 @@
       "status": "active"
     },
     {
+      "id": "4503046352",
+      "title": "Product Manager | Retail | Corporate | Dubai",
+      "company": "Al-Futtaim",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-16",
+      "salary": "",
+      "queries": [
+        "Shopify Developer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4503046352/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
       "id": "4503044711",
       "title": "UX Engineer",
       "company": "emaratech",
@@ -317,7 +698,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4503044711/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -333,9 +714,9 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502886462/",
       "firstSeen": "2026-12-23T02:11:26.063Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4502854728",
@@ -352,6 +733,22 @@
       "lastSeen": "2026-12-22T02:11:15.947Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4502845962",
+      "title": "Web Developer",
+      "company": "The Great Minds Group",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-21",
+      "salary": "",
+      "queries": [
+        "Shopify Developer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502845962/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4502683832",
@@ -447,7 +844,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502597398/",
       "firstSeen": "2026-12-22T02:11:15.947Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": "title matches \".NET\"",
       "status": "filtered"
     },
@@ -468,6 +865,23 @@
       "status": "active"
     },
     {
+      "id": "4502503024",
+      "title": "Full Stack Engineer",
+      "company": "Gateworth Group",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-18",
+      "salary": "",
+      "queries": [
+        "Next.js | United Arab Emirates",
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502503024/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
       "id": "4502500854",
       "title": "Forward Deployed Engineer",
       "company": "Open Innovation AI",
@@ -480,9 +894,41 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502500854/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4502469372",
+      "title": "Lead Solutions Engineer, Apps & Gaming",
+      "company": "TikTok",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-17",
+      "salary": "",
+      "queries": [
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502469372/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4502430784",
+      "title": "Backend Engineer II",
+      "company": "ClearGrid",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-17",
+      "salary": "",
+      "queries": [
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502430784/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4502420785",
@@ -496,7 +942,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502420785/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -512,7 +958,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502363407/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -529,7 +975,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502345858/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -548,7 +994,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502304123/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -580,9 +1026,25 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502177534/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": "title matches \"Java\"",
       "status": "filtered"
+    },
+    {
+      "id": "4502164287",
+      "title": "Principal Forward Deployed Engineer (Inception)",
+      "company": "Inception42",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-16",
+      "salary": "",
+      "queries": [
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4502164287/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4502096783",
@@ -596,9 +1058,25 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4502096783/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4501995283",
+      "title": "Designer (AI and Video)",
+      "company": "VentureOne",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-14",
+      "salary": "",
+      "queries": [
+        "Next.js | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501995283/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4501982099",
@@ -612,9 +1090,25 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501982099/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
+    },
+    {
+      "id": "4501957625",
+      "title": "Programmer Specialist",
+      "company": "Eva Interiors",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-14",
+      "salary": "",
+      "queries": [
+        "Shopify Developer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501957625/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4501939898",
@@ -644,7 +1138,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501919269/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -677,7 +1171,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501907468/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -693,7 +1187,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501904605/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -743,7 +1237,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501682296/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -777,7 +1271,7 @@
       "firstSeen": "2026-12-23T02:11:26.063Z",
       "lastSeen": "2026-12-23T02:11:26.063Z",
       "filterReason": null,
-      "status": "new"
+      "status": "active"
     },
     {
       "id": "4501669895",
@@ -796,6 +1290,22 @@
       "status": "active"
     },
     {
+      "id": "4501478376",
+      "title": "Senior .NET Application Developer (ASP.NET MVC, C#)",
+      "company": "TAT IT Technolgies",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-15",
+      "salary": "",
+      "queries": [
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501478376/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": "title matches \".NET\"",
+      "status": "filtered"
+    },
+    {
       "id": "4501473836",
       "title": "Product Manager – AI, Software Engineering & Cloud Infrastructure",
       "company": "UltaHost",
@@ -808,7 +1318,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501473836/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -861,6 +1371,70 @@
       "status": "active"
     },
     {
+      "id": "4501252746",
+      "title": "Senior Associate – Salesforce Lead (Product Dev)",
+      "company": "ALDAR",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-14",
+      "salary": "",
+      "queries": [
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501252746/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4501192015",
+      "title": "SAP BTP Consultant - CAP | SAP Build | HANA Cloud | SAP AI Core & Generative AI Hub",
+      "company": "CPME Consulting",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-16",
+      "salary": "",
+      "queries": [
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501192015/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4501156242",
+      "title": "Accounting AI Workflow Specialist (On-site in Dubai)",
+      "company": "Puffy",
+      "location": "Dubai, United Arab Emirates",
+      "posted": "2026-12-16",
+      "salary": "",
+      "queries": [
+        "Shopify Developer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501156242/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
+      "id": "4501151410",
+      "title": "Accounting AI Workflow Specialist (On-site in Dubai)",
+      "company": "Puffy",
+      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
+      "posted": "2026-12-16",
+      "salary": "",
+      "queries": [
+        "Shopify Developer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4501151410/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
       "id": "4501114589",
       "title": "President of Puffy",
       "company": "Puffy",
@@ -872,7 +1446,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4501114589/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -890,7 +1464,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500990030/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -902,11 +1476,12 @@
       "posted": "2026-12-14",
       "salary": "",
       "queries": [
-        "Next.js | United Arab Emirates"
+        "Next.js | United Arab Emirates",
+        "Frontend Engineer | Abu Dhabi, United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500973709/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -958,7 +1533,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500789309/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -975,7 +1550,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500777777/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -1006,11 +1581,12 @@
       "salary": "",
       "queries": [
         "React TypeScript | United Arab Emirates",
-        "Next.js | United Arab Emirates"
+        "Next.js | United Arab Emirates",
+        "Full Stack Developer Node.js | Dubai, United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500350173/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -1033,6 +1609,22 @@
       "status": "active"
     },
     {
+      "id": "4500197500",
+      "title": "GenAI Solution Architect - BytePlus - South Asia Market",
+      "company": "ByteDance",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-11",
+      "salary": "",
+      "queries": [
+        "React TypeScript | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4500197500/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
+    },
+    {
       "id": "4500162302",
       "title": "Full Stack JavaScript Developer",
       "company": "Halian | Managed Services, Recruitment Agency & Contract Staffing",
@@ -1045,7 +1637,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4500162302/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-22T02:11:15.947Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -1116,7 +1708,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4499979680/",
       "firstSeen": "2026-12-18T02:11:13.900Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -1150,7 +1742,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4499773963/",
       "firstSeen": "2026-12-14T02:15:37.240Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -3281,7 +3873,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4495035225/",
       "firstSeen": "2026-12-20T02:10:35.834Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -3348,7 +3940,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4494981722/",
       "firstSeen": "2026-11-27T02:12:52.357Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-12-05T02:12:50.430Z",
@@ -3723,7 +4315,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4494518536/",
       "firstSeen": "2026-12-03T02:18:53.593Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -3799,7 +4391,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4494497140/",
       "firstSeen": "2026-11-27T02:12:52.357Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -4047,7 +4639,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4493657832/",
       "firstSeen": "2026-11-27T02:12:52.357Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active"
     },
@@ -4085,22 +4677,6 @@
       "lastSeen": "2026-12-05T02:12:50.430Z",
       "filterReason": null,
       "status": "active"
-    },
-    {
-      "id": "4493545923",
-      "title": "Senior Product Designer",
-      "company": "CNTXT AI",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-23",
-      "salary": "",
-      "queries": [
-        "Next.js | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4493545923/",
-      "firstSeen": "2026-11-23T02:14:23.710Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "status": "gone"
     },
     {
       "id": "4493459019",
@@ -4513,22 +5089,6 @@
       "status": "gone"
     },
     {
-      "id": "4492407019",
-      "title": "Chief Technology Officer, SC Ventures (MyZoi)",
-      "company": "Standard Chartered",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-19",
-      "salary": "",
-      "queries": [
-        "Next.js | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4492407019/",
-      "firstSeen": "2026-11-23T02:14:23.710Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "status": "gone"
-    },
-    {
       "id": "4492387311",
       "title": "AI Engineering Lead (Blockchain & Automation)",
       "company": "SetupFX",
@@ -4594,57 +5154,6 @@
       "status": "gone"
     },
     {
-      "id": "4492302648",
-      "title": "Product Engineer (Frontend & UX)",
-      "company": "Podcast Hub",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-21",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates",
-        "Next.js | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4492302648/",
-      "firstSeen": "2026-11-22T02:12:43.016Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "status": "gone"
-    },
-    {
-      "id": "4492253068",
-      "title": "Mendix Developer",
-      "company": "Dicetek LLC",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-19",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4492253068/",
-      "firstSeen": "2026-11-20T02:12:35.220Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "status": "gone"
-    },
-    {
-      "id": "4492140473",
-      "title": "Full Stack Engineer",
-      "company": "Staff Connect UAE",
-      "location": "Dubai, United Arab Emirates",
-      "posted": "2026-11-19",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates",
-        "Senior Full Stack Engineer | United Arab Emirates",
-        "React TypeScript | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4492140473/",
-      "firstSeen": "2026-11-20T02:12:35.220Z",
-      "lastSeen": "2026-11-24T02:12:54.669Z",
-      "filterReason": null,
-      "status": "gone"
-    },
-    {
       "id": "4492109021",
       "title": "Sr Staff Product Designer - Krak",
       "company": "Kraken",
@@ -4677,22 +5186,6 @@
       "status": "gone"
     },
     {
-      "id": "4491919483",
-      "title": "Senior Software Engineer - .NET (Fullstack)",
-      "company": "Emirates",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-20",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4491919483/",
-      "firstSeen": "2026-11-22T02:12:43.016Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": "title matches \".NET\"",
-      "status": "filtered"
-    },
-    {
       "id": "4491828074",
       "title": "AI Workflow Engineer - Presales",
       "company": "Opus",
@@ -4705,23 +5198,6 @@
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4491828074/",
       "firstSeen": "2026-11-27T02:12:52.357Z",
       "lastSeen": "2026-11-30T02:14:06.193Z",
-      "filterReason": null,
-      "status": "gone"
-    },
-    {
-      "id": "4491812742",
-      "title": "Full-stack Engineer",
-      "company": "AppliedAI",
-      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-      "posted": "2026-11-18",
-      "salary": "",
-      "queries": [
-        "React TypeScript | United Arab Emirates",
-        "Next.js | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4491812742/",
-      "firstSeen": "2026-11-23T02:14:23.710Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
       "filterReason": null,
       "status": "gone"
     },
@@ -4805,7 +5281,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4491539259/",
       "firstSeen": "2026-11-18T02:13:01.040Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "description": "Role\n\nAs Sokin continues to expand its global payments platform, we're building a talent pipeline of experienced Software engineers to support future hiring needs.\n\nWe are looking for a passionate Senior Engineer who wants to join our growing team, helping us to transform and scale our payments platform.\n\nThis role will involve ownership of the entire engineering lifecycle from concept to production and release, being involved primarily in backend development with contribution to the frontend as well.\n\nAs a Senior team member you will have influence with technical direction, work collaboratively with stakeholders and drive high standards for code quality and performance. To help us drive success and achieve business goals you will be responsible for designing, building, deploying and maintaining new long-term features and services that are both scalable and reliable.\n\n\n\n\nAbout Us\n\nSokin is a next-generation B2B financial services provider, enabling businesses to make and receive global payments with greater speed, lower cost, and total transparency.\n\nOur mission is simple: we’re simplifying global business - so businesses thrive wherever they choose to grow. We deliver services across:\n\n\n\n\n• Global payments and receivables\n\n• Foreign Exchange (FX)\n\n• Treasury management\n\n• Finance reconciliations\n\n\n\n\nWe are rapidly expanding, with established presence in EMEA, APAC, and North America, backed by a strong global infrastructure and industry-leading partners, we are redefining how businesses move money worldwide.\n\nOur clients span industries from sports and entertainment to logistics and travel, and our community is growing rapidly. As we continue to expand, we’re building a team of exceptional people who share our ambition to transform the future of global payments.\n\n\n\n\nKey Responsibilities:\n\nOwn the full lifecycle of software engineering, from initial design and development through deployment, monitoring, and maintenance in production.\nCollaborate with PMs, designers, and cross-functional teams to shape and refine feature requirements, ensuring alignment with business and user needs.\nLead architectural decisions, ensuring that solutions are scalable, maintainable, and aligned with industry best practices.\nDrive the operational success of features by establishing monitoring, alerting, and support processes to ensure reliability and responsiveness.\nMentor and guide junior developers, fostering a culture of ownership, accountability, and continuous improvement within the team.\nParticipate in code reviews, ensuring that team members adhere to high standards for quality, security, and performance.\nActively engage in troubleshooting and incident response to address production issues, continually learning from these experiences to improve future resilience.\nDesign, develop, and maintain full-stack applications using Python, Flask, FastAPI, AWS, Angular and SQL databases.\nOptimize application performance, troubleshoot and resolve complex technical issues.\nStay current with industry trends and emerging technologies, advocating for their application when they benefit the organization.\n\n\n\n\nRequired Qualifications:\n\nMinimum of 5 years of professional software engineering experience, with a proven track record of end-to-end feature ownership and delivery in production environments.\nFamiliarity with modern frameworks, cloud platforms, and CI/CD pipelines that support full lifecycle engineering.\nStrong ability to translate business requirements into technical solutions that are scalable and maintainable.\nExperience managing both the development and operational aspects of software, with a focus on performance, reliability, and scalability.\nExcellent communication skills with the ability to effectively collaborate across technical and non-technical stakeholders.\nA proactive mindset for identifying potential improvements, optimizations, and innovations.\nPrior experience in a senior role with responsibilities for mentoring or guiding other team members.\nBachelor’s degree in Computer Science, Engineering, or a related field (or equivalent experience).\n\n\n\n\nSokin is an equal opportunities employer and committed to maintaining an inclusive work environment. As a growing global startup with bases across multiple countries, we were established on and continue to promote an agile, flexible working culture. Please reach out to discuss any accommodations you may require during the recruitment process.",
       "postedAgo": "1 day ago",
@@ -4819,40 +5295,6 @@
       },
       "detailsFetchedAt": "2026-11-18T02:13:01.040Z",
       "status": "active"
-    },
-    {
-      "id": "4491384292",
-      "title": "Full-Stack Developer",
-      "company": "Blue Guardian",
-      "location": "Dubai, United Arab Emirates",
-      "posted": "2026-11-19",
-      "salary": "",
-      "queries": [
-        "React TypeScript | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4491384292/",
-      "firstSeen": "2026-11-23T02:14:23.710Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "status": "gone"
-    },
-    {
-      "id": "4491280391",
-      "title": "AI Full-Stack Engineer Graduate Corporate Service System - Frontend - 2027 Start",
-      "company": "TALENTMATE",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-15",
-      "salary": "",
-      "queries": [
-        "React TypeScript | United Arab Emirates",
-        "Full Stack Developer Node.js | Dubai, United Arab Emirates",
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4491280391/",
-      "firstSeen": "2026-11-16T02:14:18.353Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": "title matches \"Graduate\"",
-      "status": "filtered"
     },
     {
       "id": "4490979365",
@@ -5017,23 +5459,6 @@
       "status": "gone"
     },
     {
-      "id": "4490464142",
-      "title": "Software Engineer – Risk & Trading Systems",
-      "company": "Enervest FZCO",
-      "location": "Dubai, United Arab Emirates",
-      "posted": "2026-11-17",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates",
-        "Senior Full Stack Engineer | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4490464142/",
-      "firstSeen": "2026-11-22T02:12:43.016Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "status": "gone"
-    },
-    {
       "id": "4490362892",
       "title": "Senior Specialist, Cloud Application Engineer",
       "company": "IHS Towers",
@@ -5060,63 +5485,6 @@
       },
       "detailsFetchedAt": "2026-11-13T02:11:06.029Z",
       "status": "active"
-    },
-    {
-      "id": "4490339833",
-      "title": "Senior Full Stack AI Engineer",
-      "company": "Parser",
-      "location": "Dubai, United Arab Emirates",
-      "posted": "2026-11-12",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates",
-        "React TypeScript | United Arab Emirates",
-        "Lead Engineer JavaScript | United Arab Emirates",
-        "Senior Full Stack Engineer | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4490339833/",
-      "firstSeen": "2026-11-13T02:11:06.029Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "description": "Senior Full-Stack AI Engineer\n\nBuild production-grade AI applications that support high-impact investment decisions.\n\n\n\n\nWho is Parser?\n\nTechnology alone does not create impact—the right teams do. Founded in 2018, Parser is a boutique technology services and consulting firm helping global organisations solve complex business challenges through digital transformation, product development and AI enablement. We are a fast-growing team of 340+ engineers and consultants across Europe, the Americas and the Middle East. We combine global reach with agility, senior expertise and close collaboration.\n\nWe work as an extension of our clients’ teams, helping them define the right problems, shape solutions and deliver technology-driven outcomes that create measurable business value. Our expertise spans software engineering, AI and data, product development, and customer experience.\n\nIf you want to think beyond execution, take ownership of outcomes, influence decisions and keep learning alongside top-tier specialists in a global environment, we’d love to meet you.\n\n\n\n\nHow will you impact?\n\nYou’ll help build and evolve an AI-enabled investment platform for a sovereign investor managing high-value assets across more than 50 countries.\n\nThe platform supports the investment lifecycle—from origination and due diligence to portfolio monitoring and valuation.\n\nWe value engineers who are resilient, adaptable, proactive, and comfortable operating in fast-paced, high-pressure environments, delivering high-quality software against demanding timelines and evolving priorities.\n\n\n\n\nYour key responsibilities:\n\nDesign, build and deploy production-grade applications using Python, TypeScript/JavaScript, React/Next.js and FastAPI.\nDevelop AI-powered features such as LLM applications, RAG pipelines, vector search, AI agents and document intelligence.\nBuild high-performance APIs, microservices, data integrations and intuitive frontend experiences.\nDeploy and operate containerised applications on Microsoft Azure and Azure Kubernetes Service (AKS), using Infrastructure as Code and CI/CD.\nPrototype and validate AI features, then turn successful experiments into secure, scalable products.\nApply engineering best practices across system design, testing, security, AI guardrails and production observability.\nCollaborate with product, investment, data and technology teams to turn business needs into practical solutions.\nTake end-to-end ownership, troubleshoot production issues and keep delivery moving as priorities evolve.\n\n\n\n\nWhat you’ll bring to the role:\n\nEssential requirements:\n\n8+ years of professional software engineering experience delivering production-grade applications.\nStrong hands-on Full Stack Expertise, particularly advanced Python and TypeScript/JavaScript, with experience in React/Next.js and backend development using FastAPI.\nPractical AI experience, building and deploying LLM-powered applications, RAG systems, vector search and AI agent workflows.\nProduction experience with Microsoft Azure, Docker, Kubernetes—AKS required—and CI/CD.\nAdvanced SQL, database design and API development skills, including experience working with structured and unstructured data.\nFamiliarity with Snowflake, Oracle, Kafka, Event Hubs or large-scale data lakehouse architectures.\nProven end-to-end ownership and the ability to solve complex problems with minimal supervision.\nResilience and adaptability, ability to perform effectively under pressure, manage shifting priorities, and maintain delivery momentum in demanding environments.\nStrong communication, collaboration, and problem-solving skills, with a pragmatic, results-oriented engineering mindset.\n\n\n\n\nDesirable requirements:\n\nExperience in financial services, fintech, investment management, private equity or capital markets technology.\nExperience working in the UAE or wider GCC, with distributed international teams, or on enterprise AI platforms.\nExperience in high-growth startups, AI product companies, or fast-paced engineering teams.\nExposure to advanced agentic AI, LLM evaluation, performance optimisation, and enterprise AI platforms.\n\n\n\n\nLocation & work model\n\nDubai or Abu Dhabi.\n\nHybrid with a requirement to work onsite in Abu Dhabi 3–4 days per week. Specific working arrangements and expectations can be discussed further during the recruitment process.\n\n\n\n\nYou will receive:\n\nThe chance to join a fast-growing organisation changing how software products are built.\nThe opportunity to be part of a multicultural community of technology experts.\nDirect access to greenfield AI projects operating at institutional, global scale.\nThe chance to join an organization with triple-digit growth that is changing the paradigm on how software products are built.\nA highly competitive compensation package.\nMedical insurance\n\n\n\n\nParser is committed to fostering an inclusive workplace and providing equal employment opportunities to all applicants regardless of race, religion, gender, sexual orientation, age, disability or any other protected characteristic under applicable law.\n\nIf you require reasonable accommodations during the recruitment process, please let us know and we will work with you to support your participation.\n\nBy applying to this role, you acknowledge that your personal data will be processed in accordance with Parser’s Privacy Notice for recruitment purposes.\n\nParser may use AI-assisted tools during certain stages of the recruitment process to support operational efficiency. Our recruiting teams use AI to streamline note-taking and scheduling. All hiring decisions are made by people, with human review and oversight.\n\n\n\n\nCome and join our #ParserCommunity.\n\nhttps://parserdigital.com/\n\nFollow us on Linkedin",
-      "postedAgo": "12 hours ago",
-      "applicants": "123 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Mid-Senior level",
-        "Employment type": "Full-time",
-        "Industries": "IT Services and IT Consulting, Technology, Information and Media, and Data Infrastructure and Analytics"
-      },
-      "detailsFetchedAt": "2026-11-13T02:11:06.029Z",
-      "status": "gone"
-    },
-    {
-      "id": "4490306344",
-      "title": "Principal Solution Architect",
-      "company": "ai71",
-      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-      "posted": "2026-11-12",
-      "salary": "",
-      "queries": [
-        "React TypeScript | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4490306344/",
-      "firstSeen": "2026-11-13T02:11:06.029Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "description": "About AI71:\n\nAI71 is an industry leader in artificial intelligence, delivering innovative solutions that empower developers, businesses and governments to solve complex challenges. AI71 builds secure, enterprise-ready applications powered by cutting-edge technology—tailored for knowledge workers and sector-specific needs. AI71 bridges the gap between advanced AI and real-world impact. Guided by a strong commitment to research and responsibility, we create transformative solutions that drive progress and empower communities.\n\nThe Role:\n\nWe are hiring a client-facing Principal Solution Architect to turn customer problems into productiongrade agentic AI solutions on our platform. You will sit between our clients and our engineering and product teams: you scope the use case, design the agent architecture, prove it works, and guide it into production. As a principal, you own our most strategic and complex accounts, set the technical standards for how agentic solutions are built, and raise the bar for the whole solutions team. This role suits someone who can whiteboard a multi-agent workflow with a CTO in the morning and debug a tool-calling failure with an engineer in the afternoon.\n\nWhat You'll Do:\n\nClient engagement and discovery\n\n\nLead technical discovery with client stakeholders, from executives to engineering teams, to identify high-value use cases for agentic AI.\nQualify use cases for feasibility, data readiness and risk, and say no to the ones that won't work.\nAct as the trusted technical advisor through pre-sales, pilot and rollout; run workshops, demos and architecture reviews.\n\n\nTranslate business processes into agent workflows clients can understand and sign off on.\n\nSolution design and architecture\n\n\nDesign end-to-end agentic solutions: agent roles, orchestration patterns (single-agent, multiagent, human-in-the-loop), tool and API integrations, memory and retrieval (RAG), and guardrails.\nIntegrate the platform with client systems: identity (SSO/OAuth), data sources, CRMs/ERPs, ticketing tools and internal APIs, including via MCP or similar tool protocols.\nMake deployment decisions across cloud, VPC and on-prem, covering security, data residency, cost and latency.\nProduce clear architecture documents, solution proposals and statements of work. Build, prove and deliver\nBuild proofs of concept and pilots hands-on: prompts, tools, agent configurations and integration code.\nDefine evaluation criteria with the client and set up evals for accuracy, reliability, safety and cost before go-live.\nGuide delivery teams and client engineers through production rollout, observability and ongoing tuning.\nTroubleshoot agent behaviour in production: tool-call failures, hallucinations, latency and cost overruns. Shape the platform\nFeed field insight back to product and engineering: feature gaps, recurring integration patterns, failure modes.\nCreate reusable assets: reference architectures, solution templates, connectors and playbooks.\nRepresent the company at client events, webinars and technical briefings. Technical leadership\nOwn the technical relationship with C-level and VP stakeholders on strategic accounts, including executive briefings and multi-year AI roadmaps.\nSet architecture standards, design review practices and delivery methodology for agentic solutions across the solutions team.\nMentor and coach senior and mid-level solution architects; lead design reviews and act as the escalation point for the hardest technical problems.\nPartner with sales and product leadership on large, multi-workstream deals: solution strategy, pricing inputs and risk assessment.\n\n\nWhat You'll Bring:\n\n\n12+ years in software engineering, solution architecture, forward-deployed engineering or technical consulting, with at least 5 years in senior client-facing architecture roles on enterprise accounts.\nHands-on work with LLM applications, including agentic systems you have taken to production at enterprise scale: prompt engineering, function/tool calling, RAG, and agent frameworks (e.g. LangGraph, CrewAI, AutoGen, Claude Agent SDK, OpenAI Agents SDK, or in-house equivalents).\nStrong coding ability in Python and/or similar languages; comfortable building integrations against downstream APIs.\nSolid grounding in cloud architecture (AWS, Azure or GCP), containers, networking and enterprise security (SSO, RBAC, secrets, data privacy).\nExcellent communication: you can explain trade-offs to non-technical executives and write architecture docs engineers’ trust.\nTrack record of leading large, multi-stakeholder engagements end to end, and of influencing executive decisions without formal authority.\nExperience mentoring architects or engineers and setting technical direction across a team.\n\n\nNice to Have:\n\n\nProduction deployments of multi-agent or long-running autonomous workflows.\nExperience with Model Context Protocol (MCP), vector databases, and workflow engines.\nBackground in regulated industries such as financial services, government, healthcare or energy.\nExperience deploying solutions in sovereign, private-cloud or on-prem environments.\nFamiliarity with AI governance and risk frameworks.\nDegree in Computer Science, Engineering or a related field, or equivalent experience.\n\n\nWhy AI71:\n\n\nMission-Driven Work: Work on cutting-edge AI applications with a talented and passionate team, solving real-world challenges in critical sectors.\nUnparalleled Opportunity: This is a chance to innovate and solve real-world challenges using AI at a company with unique access to world-leading models and resources.\nCareer Growth: We offer competitive compensation, benefits, and significant career growth opportunities as a foundational member of the team.\nWorld-Class Environment: Enjoy a flexible working environment and the latest tools & technologies needed to do your best work.",
-      "postedAgo": "19 hours ago",
-      "applicants": "104 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Not Applicable",
-        "Employment type": "Full-time",
-        "Industries": "Construction, Software Development, and IT Services and IT Consulting"
-      },
-      "detailsFetchedAt": "2026-11-13T02:11:06.029Z",
-      "status": "gone"
     },
     {
       "id": "4490127464",
@@ -5223,60 +5591,6 @@
       "status": "gone"
     },
     {
-      "id": "4489789560",
-      "title": "AI Native Creative Director - EdTech (French fluent 🇫🇷)",
-      "company": "Paradox EN",
-      "location": "Sharjah, Sharjah Emirate, United Arab Emirates",
-      "posted": "2026-11-16",
-      "salary": "",
-      "queries": [
-        "Next.js | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4489789560/",
-      "firstSeen": "2026-11-18T02:13:01.040Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "description": "What if your next playground was to build a global, iconic Brand, with a creative machine that never sleeps, and compounds?\n\nThen you’ll love this.\n\nWe’re not looking for a \"Social Media Manager\" to follow a calendar. We’re looking for an AI-native Creative Director (Brand & Content).\n\nSomeone who understands that to win today, you don’t just need \"content\", you need a Movement.\n\nThis isn’t another content job. Most content teams use AI to write captions faster. That’s the 99%. We want to be in the 0.1%: a media where AI runs the creative loop, from the signal to the hook, the cut, the post and the lesson. Every day, on every platform, in French and in English. You bring the taste. The machine you build brings the scale.\n\nHere’s the bet: a company that learns by itself grows in a way a company of people alone can’t. We aim for $10M in revenue with 10 people, each of them running a dozen agents.\n\nWhat Ai-native Content Means At Paradox 🤖\n\nParadoxically, the more AI runs our content, the more human it has to feel. AI doesn’t make more of what everyone makes. It makes more of what only we can make.\n\nOur creative machine has to be able to:\n\n\nRead the signals. Comments, DMs, retention graphs, saves, shares, search trends, objections from sales calls, and what the best creators and advertisers in the world are publishing right now.\nHold the full context of Paradox. Our DNA, years of interviews, lives and courses, member stories, and every past post with what it taught us, in one shared company brain.\nGenerate in our voice. Hooks, scripts, shorts, carousels, cuts, thumbnails and captions, in French and in English.\nShip. Format, schedule, publish and answer, on every platform.\nMeasure with real KPIs. Retention, shares, saves, follower growth, and the followers who become leads and members. Not likes.\nLearn and loop on its own. Double down on what works, kill what doesn’t, write the lesson back into the brain, and start the next cycle without waiting for a meeting.\n\n\nThis is already real. An ads library of thousands of creatives feeds our creative research. Agents cut ads from long-form content and wire Instagram comment-to-DM automations. And our product is AI-native too: Athena, our AI coach, works with members every day.\n\nOUR MISSION\n\nAt Paradox, we are convinced that greatness is trainable, and we believe self-help is broken.\n\nMost learning platforms are used the same way: consuming generic theories, getting quick highs, ending with no real change.\n\nPeople deserve more: a system that knows them, one that adapts, challenges, and grows with them.\n\nThat’s why we want to empower people at scale, by leveraging cutting edge technologies like AI, and crafting user experiences with outstanding aesthetics.\n\nWe do that by merging:\n\n\nHuman Intelligence (coaches, peers, and mentors)\nStructured Intelligence (protocols, mental models, rituals)\nTechnological Intelligence (AI personalization, feedback loops, adaptive journeys)\n\n\nTo create one seamless ecosystem: Paradox OS.\n\nShort history\n\nParadox was founded by David Laroche, a creator followed by over 2 million people and known for his interviews with icons like Tony Parker, Mike Horn, Richard Branson and Gad Elmaleh. We started in French. We’re building for the world.\n\nYOUR MISSION 🚀\n\nYou lead the Content Factory not by management, but with creativity.\n\nYour goal is to produce content that is so good, unique, and aligned with our values that people would cry if they had to unsubscribe.\n\nIn a classic content team, people do the work and AI helps. Here it’s the other way round: agents do the volume, you design the machine, set the bar and make the calls. Humans do what no machine can: taste.\n\n🎯 YOUR 5 MAIN MISSIONS\n\n\nArchitect the \"Dual-Brand\" Strategy\nBuild a symbiotic strategy where David Laroche’s personal brand and Paradox’s company brand reinforce each other without cannibalization.\nImplement radical new formats (documentaries, conceptual shorts) that shatter the boring codes of the \"Self-Help\" industry.\nDefine distinct, sharp editorial lines for each platform: Depth & Search for YouTube, Aesthetic & Vibe for Instagram, and Authority & Authenticity for LinkedIn.\n❌ The old way: a strategy deck written once a year, and a calendar filled by habit.\n🏴‍☠️ At Paradox: agents watch every platform, every competitor and every comment continuously. They tell you which angle is rising, which format is tiring and which story our audience asks for. The strategy updates every week, on evidence.\nRadical Concepting & End-to-End Delivery\nTake responsibility for the entire production chain from hooks to storyboarding the narrative, and ensuring the final cut matches the vision.\nOwn the packaging: titles, thumbnails and the first 3 seconds. You test variants every week and know your click-through and retention numbers by heart.\nDeliver what you pitch.\n❌ The old way: one shoot becomes one video and a handful of posts.\n🏴‍☠️ At Paradox: one shoot, one live or one interview becomes dozens of hooks, shorts, carousels and ad cuts by the next morning, in both languages. Concepts are tested with AI-generated drafts before we spend a day shooting them.\nBuild the Content Factory: humans and agents\nYour taste becomes the eval. You write down what makes a great hook, a great cut, a great carousel and a great story, in rules and examples the agents check themselves against. Each time you reject something, the reason goes back into the rules.\nAct as the final quality check: nothing gets published if it doesn’t meet the \"Paradox Standard\" of aesthetics and storytelling, whether a person or an agent made it.\n❌ The old way: a creative team briefs an editor, waits three days and gets two versions.\n🏴‍☠️ At Paradox: agents draft, cut, caption, translate and schedule. You keep the best, and next week their first drafts are already closer to your bar.\nFuel the Growth Engine\nAnalyze retention graphs, CTR, and CPL to iterate based on feedback, killing what fails and aggressively scaling what works.\n❌ The old way: someone pulls the stats at the end of the month and nobody changes anything.\n🏴‍☠️ At Paradox: agents read the numbers of every post every day, explain why it worked or didn’t, and propose the next test. You measure the machine itself: posts per week, time from idea to live, hit rate, and the share of the work done without a human.\nGo global, and keep the soul\nWe started in French. You build the machine that takes Paradox to English-speaking audiences: channels, formats and voice that feel native, not translated.\nAnd always: real stories told with consent, no fake claims, no fake scarcity. The machine can scale, but it doesn’t decide what’s right. You do.\n\n\nHow you’ll know you’re AI-native: you spend your time on concepts, taste and calls, not on resizing, captioning and exporting. The output grows every month while the team doesn’t.\n\nTHE IDEAL AI NATIVE CANDIDATE 😍\n\nExperience :\n\n\nProven Content Builder: You have successfully grown a media brand, a YouTube channel, or a personal brand to significant scale (100k+ followers or millions of views). You understand the mechanics of virality and retention. You’ve created at least one format that broke out, and you can show its click-through and retention numbers.\nElite Scripting Skills: You can show us scripts you wrote that performed. You know how to structure a narrative, write a hook that stops the scroll, and keep an audience engaged for 20+ minutes.\nPerformance Fluency: You have worked in environments where content had to drive business results (ads, launches, conversion), not just vanity metrics.\nAI-native Creative: you’ve built content pipelines with AI yourself: Claude Code, automations, generative video, image and voice tools, evals. Show us something you built, not a certificate.\n\n\nTraits :\n\n\nIntolerant to Mediocrity: You have \"Taste.\" You are physically pained by a bad font, a clumsy cut, or a weak headline. You fight for the details that others ignore, including in what AI produces.\nP",
-      "postedAgo": "1 day ago",
-      "applicants": "Be among the first 25 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Not Applicable",
-        "Employment type": "Full-time",
-        "Industries": "Education"
-      },
-      "detailsFetchedAt": "2026-11-18T02:13:01.040Z",
-      "status": "gone"
-    },
-    {
-      "id": "4489784818",
-      "title": "AI Native Creative Director - EdTech (French fluent 🇫🇷)",
-      "company": "Paradox EN",
-      "location": "Fujairah, Fujairah Emirate, United Arab Emirates",
-      "posted": "2026-11-16",
-      "salary": "",
-      "queries": [
-        "Next.js | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4489784818/",
-      "firstSeen": "2026-11-18T02:13:01.040Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "description": "What if your next playground was to build a global, iconic Brand, with a creative machine that never sleeps, and compounds?\n\nThen you’ll love this.\n\nWe’re not looking for a \"Social Media Manager\" to follow a calendar. We’re looking for an AI-native Creative Director (Brand & Content).\n\nSomeone who understands that to win today, you don’t just need \"content\", you need a Movement.\n\nThis isn’t another content job. Most content teams use AI to write captions faster. That’s the 99%. We want to be in the 0.1%: a media where AI runs the creative loop, from the signal to the hook, the cut, the post and the lesson. Every day, on every platform, in French and in English. You bring the taste. The machine you build brings the scale.\n\nHere’s the bet: a company that learns by itself grows in a way a company of people alone can’t. We aim for $10M in revenue with 10 people, each of them running a dozen agents.\n\nWhat Ai-native Content Means At Paradox 🤖\n\nParadoxically, the more AI runs our content, the more human it has to feel. AI doesn’t make more of what everyone makes. It makes more of what only we can make.\n\nOur creative machine has to be able to:\n\n\nRead the signals. Comments, DMs, retention graphs, saves, shares, search trends, objections from sales calls, and what the best creators and advertisers in the world are publishing right now.\nHold the full context of Paradox. Our DNA, years of interviews, lives and courses, member stories, and every past post with what it taught us, in one shared company brain.\nGenerate in our voice. Hooks, scripts, shorts, carousels, cuts, thumbnails and captions, in French and in English.\nShip. Format, schedule, publish and answer, on every platform.\nMeasure with real KPIs. Retention, shares, saves, follower growth, and the followers who become leads and members. Not likes.\nLearn and loop on its own. Double down on what works, kill what doesn’t, write the lesson back into the brain, and start the next cycle without waiting for a meeting.\n\n\nThis is already real. An ads library of thousands of creatives feeds our creative research. Agents cut ads from long-form content and wire Instagram comment-to-DM automations. And our product is AI-native too: Athena, our AI coach, works with members every day.\n\nOUR MISSION\n\nAt Paradox, we are convinced that greatness is trainable, and we believe self-help is broken.\n\nMost learning platforms are used the same way: consuming generic theories, getting quick highs, ending with no real change.\n\nPeople deserve more: a system that knows them, one that adapts, challenges, and grows with them.\n\nThat’s why we want to empower people at scale, by leveraging cutting edge technologies like AI, and crafting user experiences with outstanding aesthetics.\n\nWe do that by merging:\n\n\nHuman Intelligence (coaches, peers, and mentors)\nStructured Intelligence (protocols, mental models, rituals)\nTechnological Intelligence (AI personalization, feedback loops, adaptive journeys)\n\n\nTo create one seamless ecosystem: Paradox OS.\n\nShort history\n\nParadox was founded by David Laroche, a creator followed by over 2 million people and known for his interviews with icons like Tony Parker, Mike Horn, Richard Branson and Gad Elmaleh. We started in French. We’re building for the world.\n\nYOUR MISSION 🚀\n\nYou lead the Content Factory not by management, but with creativity.\n\nYour goal is to produce content that is so good, unique, and aligned with our values that people would cry if they had to unsubscribe.\n\nIn a classic content team, people do the work and AI helps. Here it’s the other way round: agents do the volume, you design the machine, set the bar and make the calls. Humans do what no machine can: taste.\n\n🎯 YOUR 5 MAIN MISSIONS\n\n\nArchitect the \"Dual-Brand\" Strategy\nBuild a symbiotic strategy where David Laroche’s personal brand and Paradox’s company brand reinforce each other without cannibalization.\nImplement radical new formats (documentaries, conceptual shorts) that shatter the boring codes of the \"Self-Help\" industry.\nDefine distinct, sharp editorial lines for each platform: Depth & Search for YouTube, Aesthetic & Vibe for Instagram, and Authority & Authenticity for LinkedIn.\n❌ The old way: a strategy deck written once a year, and a calendar filled by habit.\n🏴‍☠️ At Paradox: agents watch every platform, every competitor and every comment continuously. They tell you which angle is rising, which format is tiring and which story our audience asks for. The strategy updates every week, on evidence.\nRadical Concepting & End-to-End Delivery\nTake responsibility for the entire production chain from hooks to storyboarding the narrative, and ensuring the final cut matches the vision.\nOwn the packaging: titles, thumbnails and the first 3 seconds. You test variants every week and know your click-through and retention numbers by heart.\nDeliver what you pitch.\n❌ The old way: one shoot becomes one video and a handful of posts.\n🏴‍☠️ At Paradox: one shoot, one live or one interview becomes dozens of hooks, shorts, carousels and ad cuts by the next morning, in both languages. Concepts are tested with AI-generated drafts before we spend a day shooting them.\nBuild the Content Factory: humans and agents\nYour taste becomes the eval. You write down what makes a great hook, a great cut, a great carousel and a great story, in rules and examples the agents check themselves against. Each time you reject something, the reason goes back into the rules.\nAct as the final quality check: nothing gets published if it doesn’t meet the \"Paradox Standard\" of aesthetics and storytelling, whether a person or an agent made it.\n❌ The old way: a creative team briefs an editor, waits three days and gets two versions.\n🏴‍☠️ At Paradox: agents draft, cut, caption, translate and schedule. You keep the best, and next week their first drafts are already closer to your bar.\nFuel the Growth Engine\nAnalyze retention graphs, CTR, and CPL to iterate based on feedback, killing what fails and aggressively scaling what works.\n❌ The old way: someone pulls the stats at the end of the month and nobody changes anything.\n🏴‍☠️ At Paradox: agents read the numbers of every post every day, explain why it worked or didn’t, and propose the next test. You measure the machine itself: posts per week, time from idea to live, hit rate, and the share of the work done without a human.\nGo global, and keep the soul\nWe started in French. You build the machine that takes Paradox to English-speaking audiences: channels, formats and voice that feel native, not translated.\nAnd always: real stories told with consent, no fake claims, no fake scarcity. The machine can scale, but it doesn’t decide what’s right. You do.\n\n\nHow you’ll know you’re AI-native: you spend your time on concepts, taste and calls, not on resizing, captioning and exporting. The output grows every month while the team doesn’t.\n\nTHE IDEAL AI NATIVE CANDIDATE 😍\n\nExperience :\n\n\nProven Content Builder: You have successfully grown a media brand, a YouTube channel, or a personal brand to significant scale (100k+ followers or millions of views). You understand the mechanics of virality and retention. You’ve created at least one format that broke out, and you can show its click-through and retention numbers.\nElite Scripting Skills: You can show us scripts you wrote that performed. You know how to structure a narrative, write a hook that stops the scroll, and keep an audience engaged for 20+ minutes.\nPerformance Fluency: You have worked in environments where content had to drive business results (ads, launches, conversion), not just vanity metrics.\nAI-native Creative: you’ve built content pipelines with AI yourself: Claude Code, automations, generative video, image and voice tools, evals. Show us something you built, not a certificate.\n\n\nTraits :\n\n\nIntolerant to Mediocrity: You have \"Taste.\" You are physically pained by a bad font, a clumsy cut, or a weak headline. You fight for the details that others ignore, including in what AI produces.\nP",
-      "postedAgo": "1 day ago",
-      "applicants": "Be among the first 25 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Not Applicable",
-        "Employment type": "Full-time",
-        "Industries": "Education"
-      },
-      "detailsFetchedAt": "2026-11-18T02:13:01.040Z",
-      "status": "gone"
-    },
-    {
       "id": "4489724599",
       "title": "Senior Product Engineer",
       "company": "Talent Seed",
@@ -5316,7 +5630,7 @@
       "title": "Senior Software Engineer - Digital Workplace",
       "company": "Canonical",
       "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-12-02",
+      "posted": "2026-12-23",
       "salary": "",
       "queries": [
         "Senior Frontend Engineer | Dubai, United Arab Emirates",
@@ -5325,7 +5639,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4489642434/",
       "firstSeen": "2026-11-12T02:12:25.968Z",
-      "lastSeen": "2026-12-15T02:15:15.342Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "description": "Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.\n\nThe company is founder-led, profitable, and growing.\n\nThe role\n\nWe build internal systems to the same standard as our public products: specified, tested, reviewed and observable. We want engineers who enjoy that rigour and take full ownership of what they ship.\n\nWhat You Will Do\n\n\nDesign and deliver systems and platforms, including intuitive UIs\nBuild Go services and APIs that connect many data sources\nDesign data models and architecture for connected systems\nTurn data into clear dashboards and visualisations\nBuild LLM-powered features into everyday workflows\nWrite specs, estimate work and deliver to agreed criteria\nSet a high bar in code review, testing and documentation\nPartner with non-technical colleagues to turn needs into tools\nMentor engineers and improve how the team works\n\n\nWho You Are\n\nYou have deep expertise in at least two of:\n\n\nBack-end services in Go\nModern front-end engineering [React/Svelte/TypeScript]\nData engineering and analytics\nData visualisation\nApplied LLM/ML in production workflows\n\n\nYou Also\n\n\nTreat testing, security, performance and accessibility as part of the job\nHandle sensitive people data with care\nWrite clearly and work well in a distributed team\nOwn your work from first spec to production\n\n\nNice to have: Python, Go, React, Svelte, PostgreSQL, Kubernetes, a history of building tools for HR, finance or operations.\n\nThe ideal candidate will use their passion for experimentation and analytics to build tomorrow’s tech organisation. This team will help us gain insights into the business and our talent pool, and use those insights to improve the experience of working at Canonical.\n\nAs a Workplace Engineer at Canonical, you need an analytical, data-driven mind and a passion to connect and make sense of interesting data from APIs. We focus heavily on the collection of metrics, optimising processes, and ways of working across Canonical. You need to demonstrate leadership, excellence, and consistency and will mentor others in the team.\n\nWhat We Offer Colleagues\n\nWe consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.\n\n\nDistributed work environment with twice-yearly team sprints in person\nPersonal learning and development budget of USD 2,000 per year\nAnnual compensation review\nRecognition rewards\nAnnual holiday leave\nMaternity and paternity leave\nTeam Member Assistance Program & Wellness Platform\nOpportunity to travel to new locations to meet colleagues\nPriority Pass and travel upgrades for long-haul company events\n\n\nAbout Canonical\n\nCanonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004. Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.\n\nCanonical is an equal opportunity employer\n\nWe are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products. Whatever your identity, we will give your application fair consideration.",
       "postedAgo": "1 day ago",
@@ -5339,6 +5653,22 @@
       },
       "detailsFetchedAt": "2026-11-12T02:12:25.968Z",
       "status": "active"
+    },
+    {
+      "id": "4489640366",
+      "title": "Senior Software Engineer - MAAS",
+      "company": "Canonical",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-24",
+      "salary": "",
+      "queries": [
+        "Senior Full Stack Engineer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4489640366/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4489559773",
@@ -5555,33 +5885,6 @@
       "status": "gone"
     },
     {
-      "id": "4488877029",
-      "title": "Senior AI Product Engineer",
-      "company": "Nameless Ventures",
-      "location": "Dubai, United Arab Emirates",
-      "posted": "2026-11-09",
-      "salary": "",
-      "queries": [
-        "Senior Frontend Engineer | Dubai, United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488877029/",
-      "firstSeen": "2026-11-10T02:12:32.156Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "status": "gone",
-      "detailsFetchedAt": "2026-11-12T02:12:25.968Z",
-      "description": "Looking for a Senior AI Product Engineer in Dubai! 👀\n\n\n\n\nAnd no, I don't mean someone who occasionally opens ChatGPT to help write a few lines of code. 😂\n\n\n\n\nI'm working with a Dubai-based PropTech startup that's building an AI-powered platform to change how real estate agencies operate.\n\n\n\n\nThink AI agents, intelligent workflows, automation, and building products that genuinely solve problems rather than just adding AI for the sake of it.\n\n\n\n\nWhat we're looking for:\n\nStrong Full Stack engineering background with hands-on experience building products from scratch.\nExperience building AI agents and LLM-powered applications that have actually made it into production.\nDeep understanding of AI development tools like Claude Code, ChatGPT, and other AI-assisted workflows.\nKnowledge of LLM evaluations, observability, prompt engineering, prompt caching, and prompt injection.\nSomeone who can take a problem, figure out the architecture, build the solution, test it, and ship it. End to end.\nA curious, adaptable engineer who isn't afraid to work across backend, frontend, mobile, or whatever the product needs.\n\n\n\n\nThe biggest thing? OWNERSHIP (Not yelling, just emphasizing)\n\n\n\n\nWe're not looking for someone who needs a perfectly written technical specification before getting started.\n\n\n\n\nWe want someone who can take an idea, challenge it, figure out the best way to build it, and actually deliver.\n\n\n\n\n💰Up to 26K AED P/M\n\n⏰ Very flexible hours (yes, you can sleep in till 10AM)\n\n🚀 Other benefits\n\n\n\n\nIf this sounds like you, drop me a message with your CV and, more importantly, tell me what you've actually built with AI. 👀",
-      "postedAgo": "2 days ago",
-      "applicants": "Over 200 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Mid-Senior level",
-        "Employment type": "Full-time",
-        "Industries": "Staffing and Recruiting"
-      }
-    },
-    {
       "id": "4488597890",
       "title": "Senior Full-Stack Product Engineer",
       "company": "Salt",
@@ -5610,22 +5913,6 @@
       },
       "detailsFetchedAt": "2026-11-14T02:12:59.358Z",
       "status": "gone"
-    },
-    {
-      "id": "4488333706",
-      "title": "Senior Fullstack Developer (Java / Kotlin and Angular/ Typescript)",
-      "company": "deltaconX AG",
-      "location": "Abu Dhabi, Abu Dhabi Emirate, United Arab Emirates",
-      "posted": "2026-11-10",
-      "salary": "",
-      "queries": [
-        "Senior Full Stack Engineer | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4488333706/",
-      "firstSeen": "2026-11-12T02:12:25.968Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": "title matches \"Java\"",
-      "status": "filtered"
     },
     {
       "id": "4488272742",
@@ -5675,7 +5962,7 @@
       "title": "Senior/Staff/Principal Engineer",
       "company": "Canonical",
       "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-12-02",
+      "posted": "2026-12-24",
       "salary": "",
       "queries": [
         "Next.js | United Arab Emirates",
@@ -5683,7 +5970,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4487871304/",
       "firstSeen": "2026-11-12T02:12:25.968Z",
-      "lastSeen": "2026-12-10T02:16:08.973Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-11-13T02:11:06.029Z",
@@ -5703,14 +5990,14 @@
       "title": "Staff Solutions Engineer",
       "company": "Kong",
       "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-27",
+      "posted": "2026-12-19",
       "salary": "",
       "queries": [
         "Full Stack Developer Node.js | Dubai, United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4487774878/",
       "firstSeen": "2026-11-12T02:12:25.968Z",
-      "lastSeen": "2026-12-10T02:16:08.973Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-11-13T02:11:06.029Z",
@@ -5860,7 +6147,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4486164397/",
       "firstSeen": "2026-11-03T02:13:20.700Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-11-04T02:11:48.393Z",
@@ -5971,7 +6258,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4485417508/",
       "firstSeen": "2026-11-03T02:13:20.700Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-11-04T02:11:48.393Z",
@@ -6071,7 +6358,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4484642867/",
       "firstSeen": "2026-11-04T02:11:48.393Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "description": "We're building the connective tissue between humans, cities, and technology: robots on the ground, live spatial intelligence, an AI companion with memory, holographic sports experiences that didn't exist a year ago. None of it works without a frontend that feels as alive as the ideas behind it, and that's where you come in.\n\nWhat we're looking for, and why\n\nWe need a senior frontend developer who can take intuitive, responsive interfaces from idea to shipped product, and who gets real satisfaction from the details that make something feel effortless to use. As our product surface grows across platforms, we need someone who can own that experience end to end, not just execute a spec.\n\nWhat you'll be working on\n\n\nDeveloping and maintaining scalable web applications using modern JavaScript frameworks (React, Vue, or Angular)\nWorking closely with designers and backend engineers to deliver cohesive, pixel-perfect experiences\nOptimizing applications for speed and scalability\nWriting clean, maintainable, well-documented code\nImplementing UI/UX best practices and accessibility standards\nTaking part in code reviews and sharing what you know with the team\nKeeping an eye on where frontend is heading and bringing good ideas back to the team\n\n\nWhat makes this role different\n\nEngineering here is flat: no layers between you and the decision, no waiting on a chain of approvals to ship something good. You'll work in person in Abu Dhabi, alongside a small, genuinely international team, often a short walk from robots that are actually deployed and being tested. What you build will be felt immediately, by real users, on real products.\n\nSkills we need\n\n\n6+ years of frontend development experience\nStrong HTML5, CSS3, and JavaScript (ES6+)\nExperience with React (preferred), Vue, or Angular\nComfort working with RESTful APIs and asynchronous data\nStrong grasp of responsive design and cross-browser compatibility\nGit and modern version control workflows\nFamiliarity with build tools like Webpack, Vite, or Parcel\n\n\nNice to have: TypeScript, testing frameworks (Jest, Cypress), experience in Agile/Scrum environments, familiarity with Figma or Sketch, a solid sense of SEO and performance fundamentals.\n\nWhat we're not looking for\n\nThis isn't a role for someone who wants a spec handed to them and nothing more, or who'd rather manage the work than build it. If you need a lot of process and structure to do your best work, or you're looking for a remote 9-to-5, this probably isn't the fit.",
       "postedAgo": "17 hours ago",
@@ -6112,6 +6399,22 @@
       },
       "detailsFetchedAt": "2026-11-05T02:13:17.213Z",
       "status": "active"
+    },
+    {
+      "id": "4484386618",
+      "title": "Server Side Swift Developer - Level Shoes",
+      "company": "Chalhoub Group",
+      "location": "Dubai, Dubai, United Arab Emirates",
+      "posted": "2026-12-15",
+      "salary": "",
+      "queries": [
+        "Shopify Developer | United Arab Emirates"
+      ],
+      "linkedinUrl": "https://www.linkedin.com/jobs/view/4484386618/",
+      "firstSeen": "2026-12-25T02:11:32.815Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
+      "filterReason": null,
+      "status": "new"
     },
     {
       "id": "4484381505",
@@ -6286,7 +6589,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4479960196/",
       "firstSeen": "2026-10-21T07:11:51.115Z",
-      "lastSeen": "2026-12-23T02:11:26.063Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "description": "Binance is a leading global blockchain ecosystem behind the world’s largest cryptocurrency exchange by trading volume and registered users. We are trusted by 300+ million people in 100+ countries for our industry-leading security, user fund transparency, trading engine speed, deep liquidity, and an unmatched portfolio of digital-asset products. Binance offerings range from trading and finance to education, research, payments, institutional services, and more. Our mission is to increase the freedom of money and financial access for people around the world.\n\nAbout The Team\n\nThe Identity & Security team owns the front door to Binance. We build and operate the registration, login, and account security experience used by every one of our 300M+ users — social login, OAuth and third-party authorization, multi-factor authentication, passkeys and FIDO2, device management, account activity, and account closure.\n\nWe are currently building an in-house AI facial recognition security product for KYC verification and user safety, replacing our existing third-party vendor solution. This is a to-C product serving hundreds of millions of users, directly impacting account security and identity verification experience at scale.\n\nOur work sits where three forces meet: enormous scale, strict security and regulatory constraints, and the reality that one extra verification step can block an attacker or lock out a legitimate user. We ship across web, mobile mini programs, and in-app webviews, and we publish the shared authentication libraries and SDKs that the rest of Binance builds on.\n\nResponsibilities\n\n\nDesign, develop, and maintain the login, registration, and account security applications across web and mobile clients\nBuild the in-house AI facial recognition security product end to end — KYC verification, liveness detection, face matching — replacing the existing third-party vendor solution\nBuild authentication capabilities end to end: passkeys / FIDO2 (WebAuthn), authenticator apps, security keys, SMS and email verification, and biometric flows\nOwn the multi-factor authentication orchestration layer — verification strategy, step-up logic, and user-level customization — balancing security strength against completion rate with measurable outcomes\nCollaborate closely with the AI algorithm team to integrate facial recognition, liveness detection, and other AI model capabilities into the product frontend and backend, building high-concurrency, low-latency online inference services\nMaintain and evolve the shared security component and logic libraries consumed by multiple product applications, and the authentication SDKs published to teams across the company; take responsibility for bundle size, initialization behavior, and backward compatibility\nDevelop and operate the Node.js server-side layer: server-side rendering, route-level authentication guards, session validation and redirects, localized routing, and first-paint performance\nBuild and refine the BFF layer — aggregating upstream security services and turning raw error codes into results the frontend can consume and users can act on\nImplement platform-specific behavior for web, mini program, and low-end device targets while keeping shared and platform-specific code cleanly separated\nDrive engineering quality: unit and end-to-end test coverage, instrumentation and observability, build and local development experience\nUse funnel and event data to find drop-off in login and verification flows, and drive optimization from evidence rather than intuition\nCollaborate closely with product, design, risk, customer support, backend, iOS, and Android teams; independently own the end-to-end design and delivery of a sub-domain such as passkeys, MFA orchestration, or facial recognition verification\n\n\nRequirements\n\n\nBachelor's or Master's degree in Computer Science, Engineering, or equivalent industry experience\n3–8 years of frontend or full stack engineering experience, including consumer-facing products taken from zero to one or evolved over multiple years\nStrong web fundamentals: HTML, CSS, JavaScript/TypeScript, browser rendering, networking, caching, and performance optimization\nDeep proficiency in React 18+ and TypeScript, with solid command of state management, data-fetching patterns, and complex multi-step form and flow orchestration\nProduction Node.js experience: server-side rendering or isomorphic applications, BFF layering, API aggregation and caching, and the ability to independently debug server-side runtime issues\nA clear methodology for modeling complex flows — authentication and verification are highly branched, stateful, interruptible, and resumable, and need to be abstracted into testable, reusable models rather than nested conditionals\nSolid engineering practice: modular architecture, component design, unit and E2E testing, CI/CD, and responsible judgment on breaking changes to shared libraries (versioning, staged rollout, rollback)\nProficient with AI-assisted development tools (Cursor / Claude Code / Copilot, etc.) with practical experience incorporating them into daily development workflows\nStrong analytical and troubleshooting skills for diagnosing production issues, compatibility problems, and performance bottlenecks independently\nFluency in Mandarin is required to be able to coordinate with overseas partners and stakeholders. Additional languages would be an advantage.\n\n\nWhy Binance\n\n\nShape the future of finance\nCollaborate with world-class talent in a user-centric global organization with a flat structure\nTackle challenging projects in a fast-paced and innovative enviornment with autonomy\nThrive in a results-driven workplace with opportunities for career growth and continuous learning\nCompetitive salary and company benefits\nRemote-first, work-from-home arrangement (may vary depending on the nature of the role and team)\n\n\nBinance is committed to being an equal opportunity employer. We believe that having a diverse workforce is fundamental to our success.\n\nBy submitting a job application, you acknowledge that you have read our Candidate Privacy Notice.\n\nWe may use artificial intelligence (AI) tools to support parts of the hiring process, such as reviewing applications, analyzing resumes, or assessing responses and identifying potential inconsistencies or verification signals in application materials based on available information. These tools assist our recruitment team but do not replace human judgment. Final hiring decisions are ultimately made by humans. If you would like more information about how your data is processed, please contact us.",
       "postedAgo": "2 days ago",
@@ -6540,7 +6843,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4475414345/",
       "firstSeen": "2026-10-08T08:31:33.290Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "description": "Join the Future of Security at Netskope\n\nNetskope (NASDAQ: NTSK) is a leader in modern security and networking for the cloud and AI era. We secure and accelerate cloud, data, and AI in real time, everywhere. Thousands of customers, including more than 30 of the Fortune 100, trust the Netskope One platform, its Zero Trust Engine, and the powerful NewEdge network to gain full visibility and control without performance trade-offs.\n\nAt Netskope, our technology is driven by our greatest strength: our people. We believe that belonging powers innovation, and success is both personal and organizational. We embrace differences in gender, ethnicity, beliefs, ability, and identity, creating an environment where every voice is heard and respected. We empower our employees to bring their authentic selves to work, grow their careers through continuous education and mentorship, and lead with transparency and curiosity. Join a team where you belong, where you are encouraged to be an entrepreneur, and where together, we continue to redefine the landscape of security.\n\nVisit Careers at Netskope to learn more. Follow us on LinkedIn and Instagram.\n\nAbout The Role\n\nNetskope stands as the foremost leader in Security Service Edge (SSE), establishing the benchmark for how modern enterprises secure access across cloud, web, and private applications. The platform is trusted by more than 5,000 organizations worldwide, including 30+ of the Fortune 100, providing Zero Trust Network Access, Cloud Access Security Broker, and Secure Web Gateway capabilities through a single-pass, cloud-native architecture.\n\nUnderpinning these capabilities is a highly resilient global network engineered for continuous availability, managed directly by Netskope's Platform Reliability Engineering team. This expansive infrastructure consists of hundreds of Points of Presence across every major region, hundreds of BGP sessions spanning internet exchanges, transit providers, and direct peering partners, and a robust multi-vendor stack of routers, switches, firewalls, and load balancers that enterprises trust with their most security-critical traffic. The platform delivers:\n\n\n99.999% availability with guaranteed low-latency performance for enterprise customers worldwide\nHundreds of globally distributed Points of Presence providing best-path routing and regional redundancy\nHundreds of BGP peering, transit, and internet exchange relationships managed and optimized continuously\nMulti-vendor network infrastructure (Cisco, Juniper, Arista, F5, Palo Alto) spanning data centers across every major region\nGTM and GSLB-driven traffic management ensuring seamless failover and performance at global scale\nStrict RTO and RPO objectives with zero-downtime change execution across a live production network\nContinuous capacity expansion as Netskope grows into new markets and enterprise segments\n\n\nAs a Senior Network Engineer on this team, you will be the network domain owner embedded within the team. You will keep this infrastructure healthy, well-monitored, and continuously improving — owning day-to-day operations end-to-end while proactively identifying and resolving risks before they reach customers. This is a high-ownership role for an engineer who genuinely cares about uptime and takes pride in knowing the health of their network without being told to look.\n\nResponsibilities\n\n\nConfigure, maintain, and troubleshoot routers and switches across a multi-vendor environment — Cisco IOS/NX-OS, Juniper Junos, and Arista EOS\nManage BGP peering sessions with transit providers, internet exchanges, and direct peering partners; tune route policy, path selection, and prefix filtering to optimize performance and cost across hundreds of sessions\nInstall and configure new ISP transit links; manage circuit turn-up, capacity monitoring, and provider coordination globally\nConfigure and maintain firewalls including rulesets, NAT policies, zone-based security, and periodic policy audit and cleanup\nConfigure and manage load balancers including GTM/GSLB components, virtual servers, health monitors, persistence profiles, and SSL offload for multi-region traffic management\nMonitor network health continuously — reviewing dashboards and utilization trends, identifying degradation patterns, and acting proactively before issues escalate to customer impact\nUpgrade software on production routers, switches, firewalls, and load balancers with minimal disruption; plan and execute changes with documented rollback procedures\nConfigure and maintain IPsec/IKE VPN tunnels across the global PoP footprint\nPerform packet captures and traffic analysis to diagnose issues and support incident investigations\nTroubleshoot problems from the network layer through the application layer, own root cause analysis, and drive permanent remediations\nBuild and extend monitoring tools and dashboards to improve visibility into network performance and availability across all regions\nUse BGP policies and traffic engineering to minimize latency to customers, balance load across providers, and manage congestion across internet exchange relationships\n\n\nRequired Skills & Experience\n\n\n8+ years of hands-on network engineering experience in production internet-facing data center or SaaS environments\nMulti-vendor routing and switching expertise — Cisco, Juniper, and Arista; comfortable configuring and troubleshooting across all three in production\nExpert-level BGP — peering and transit configurations, route policy design, path optimization, and troubleshooting for IPv4 and IPv6 at scale\nFirewall operations experience in production environments — Juniper SRX, Palo Alto, Cisco ASA/FTD, or equivalent\nLoad balancer and GTM/GSLB experience — F5 BIG-IP, Citrix ADC, or equivalent; virtual server management, health monitoring, global traffic management across multiple regions\nStrong L2 through L7 protocol knowledge — spanning-tree, LACP, MLAG, VLANs, BGP, OSPF, DNS, NTP, SNMP, SSH, Syslog, HTTP/S, SSL/TLS\nExperience with network monitoring platforms and dashboard tooling; ability to read utilization trends and build meaningful alert thresholds\nProficiency with packet capture and traffic analysis tools (Wireshark, tcpdump)\nSolid Linux experience including basic scripting\nBackground in KVM/ESXI hypervisor networking\nStrong documentation habits — change records, runbooks, architecture diagrams, and post-incident write-ups\nPrior experience in a public-facing SaaS, cloud, or internet infrastructure environment strongly preferred\nBSCS or equivalent required, MSCS or equivalent strongly preferred\n\n\nNetskope is committed to implementing equal employment opportunities for all employees and applicants for employment. Netskope does not discriminate in employment opportunities or practices based on religion, race, color, sex, marital or veteran statues, age, national origin, ancestry, physical or mental disability, medical condition, sexual orientation, gender identity/expression, genetic information, pregnancy (including childbirth, lactation and related medical conditions), or any other characteristic protected by the laws or regulations of any jurisdiction in which we operate.\n\nNetskope respects your privacy and is committed to protecting the personal information you share with us, please refer to Netskope's Privacy Policy for more details.\n\nThe application window for this position is expected to close within 50 days. You may apply by filling out the below information, or visiting our Netskope Careers site.",
       "postedAgo": "22 hours ago",
@@ -6606,14 +6909,14 @@
       "title": "Solutions Architect - AI Factory, South Africa",
       "company": "NVIDIA",
       "location": "United Arab Emirates",
-      "posted": "2026-12-02",
+      "posted": "2026-12-24",
       "salary": "",
       "queries": [
         "Next.js | United Arab Emirates"
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4471985032/",
       "firstSeen": "2026-09-30T08:08:25.118Z",
-      "lastSeen": "2026-12-10T02:16:08.973Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-10-01T08:27:21.783Z",
@@ -6784,7 +7087,7 @@
         "Full Stack Developer Node.js | Dubai, United Arab Emirates"
       ],
       "firstSeen": "2026-09-28T06:30:55.239Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-09-28T06:53:03.446Z",
@@ -6817,36 +7120,6 @@
       "status": "gone"
     },
     {
-      "id": "4466432389",
-      "title": "Forward Deployed Engineer, UAE",
-      "company": "Telnyx",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-15",
-      "salary": "",
-      "queries": [
-        "React TypeScript | United Arab Emirates",
-        "Full Stack Developer Node.js | Dubai, United Arab Emirates",
-        "Senior Frontend Engineer | Dubai, United Arab Emirates",
-        "Lead Engineer JavaScript | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4466432389/",
-      "firstSeen": "2026-10-04T07:53:13.985Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "description": "About Telnyx\n\nTelnyx is an industry leader that's not just imagining the future of global connectivity—we're building it. From architecting and amplifying the reach of a private, global, multi-cloud IP network, to bringing hyperlocal edge technology right to your fingertips through intuitive APIs, we're shaping a new era of seamless interconnection between people, devices, and applications.\n\nWe're driven by a desire to transform and modernize what's antiquated, automate the manual, and solve real-world problems through innovative connectivity solutions. As a testament to our success, we're proud to stand as a financially stable and profitable company. Our robust profitability allows us not only to invest in pioneering technologies but also to foster an environment of continuous learning and growth for our team.\n\nOur collective vision is a world where borderless connectivity fuels limitless innovation. By joining us, you can be part of laying the foundations for this interconnected future. We're currently seeking passionate individuals who are excited about the opportunity to contribute to an industry-shaping company while growing their own skills and careers.\n\nThe Role\n\nWe're building a local Enterprise Sales Pod in Dubai — one AE and one Forward Deployed Engineer (FDE), working together to build a Telnyx enterprise business in your market. You'll embed directly with enterprise customers to architect and ship production systems on Telnyx's global network — voice, messaging, AI, and wireless.\n\nThis isn't about demoing products. It's about building real solutions that work at scale.\n\nYou'll work side-by-side with a dedicated Enterprise AE — not a demo resource, but a commercial partner who owns the named-account list, builds executive relationships, and closes the deal. You own the technical side: discovery, architecture, POC, and production go-live. You win together. No throw-over-the-wall.\n\nThe Pod Model\n\nEnterprise AE — owns the named-account list, builds executive relationships, gets in the room, owns commercial qualification and close, expands the account.\n\nForward Deployed Engineer — owns technical discovery, designs the architecture, builds the POC when gated, gets the first workload live, removes blockers and finds the next workload.\n\nWe sell the workload, not the SKU. Customers buy a production outcome — an AI contact center, a SOC/NOC agent, global communications, connected mobility, or enterprise inference — that runs on Telnyx primitives (voice, messaging, numbers, wireless, Voice AI, inference, agents, connectivity). You lead with the outcome conversation, not a product menu.\n\nWhat You'll Do\n\n\nEmbed with enterprise customers to understand their communications workflows, AI use cases, and integration challenges firsthand\nBuild and deploy custom implementations: AI Voice Assistants, Telnyx APIs (Voice, Messaging, Fax, Wireless), WebRTC\nRun open-weight LLMs in customer environments — consume GLM, Kimi, DeepSeek, Qwen, and MiniMax through Telnyx Inference (OpenAI-compatible API; there's no model infrastructure for you to run), or deploy self-hosted stacks (Llama, Mistral, and region-specific models like Jais, Fanar, or other Arabic-language sovereign models) behind your own serving engine when air-gapped or sovereign-cloud requirements demand it\nDeploy and operate LiteLLM as the model gateway in customer environments: a unified OpenAI-compatible interface across self-hosted open-weight models and hosted providers, with routing, load balancing, retries and fallbacks, rate limits, and per-team virtual keys\nInstrument and govern LLM usage through the gateway — cost tracking and budgets, caching, logging and observability (OpenTelemetry, Langfuse, or similar), and guardrails — so customers can see and control what their AI workloads are doing\nWire production observability for everything you ship — metrics, logs, traces, dashboards, and alerting (e.g. Prometheus + Grafana for metrics, OpenTelemetry for traces, Graylog or ELK for logs — or the customer's existing stack) — so you and the customer's ops team both know what \"healthy\" looks like and what pages whom when it isn't\nDesign model routing strategies for real-time voice workloads, balancing latency, cost, and quality, with sane fallback behavior when a provider degrades\nMake the build-vs-buy case between self-hosted open-weight models and hosted frontier APIs, and keep the customer's application code portable across both\nAdapt models to customer domains: prompt and RAG pipelines and evaluation harnesses for Arabic and English language use cases and UAE/GCC-specific regulatory environments (UAE PDPL, Dubai data sovereignty, cloud localization requirements)\nLead POCs, pilots, and production launches from whiteboard to go-live\nOwn customer outcomes — stay engaged until the solution is live and stable\nCollaborate directly with Product and Engineering to shape the roadmap based on field insights from the UAE and the broader GCC\nCreate clear technical documentation, runbooks, and maintainable solutions for handoff\nTroubleshoot and resolve complex integration issues alongside customer teams\n\n\nWhat We're Looking For\n\n\nCS degree or equivalent experience\n3+ years building and shipping production software — you've written code that real users depended on, you've been on-call for it, and you've debugged it when things broke. (A consulting background counts if this is also true of you.)\nProficiency in multiple languages: Python, Node.js/TypeScript, Go — you're more dangerous in some than others. (Telnyx Edge Compute — functions and stateful actors — is TypeScript, so that one pulls double duty.)\nPractical understanding of what breaks in front of a model in production: provider rate limits and quotas, timeout and retry behavior, streaming, token accounting and cost attribution, and the failure modes that only show up under concurrency\nComfortable deploying containerized services on Kubernetes, with secrets management, config, and upgrades as part of the deployment story\nYou've wired observability and been paged because of it — Prometheus + Grafana, OpenTelemetry, Graylog, ELK, or equivalent. You know what to monitor, what to alert on, and what \"healthy\" looks like\nHigh-concurrency experience — Kafka, message queues, or event streams at real scale. When throughput spikes you know what breaks — consumer lag, backpressure, hot partitions, rebalance stalls — and what absorbs it: partitioning, consumer groups, parallelism up to your partition count\nYou've built APIs from scratch, not just consumed them — OpenAPI spec, REST/GraphQL design, auth, rate limiting, versioning, idempotency\nEvent-driven thinking and cloud-native instincts\nExposure to SIP, WebRTC, or real-time voice/messaging systems\nSelf-sufficient by default — there's no engineering team behind you. You read the code and the docs, ask the customer (not your manager), and make sound engineering judgment calls on your own\nCustomer-facing engineering experience — you can run discovery with a customer's engineers and present to their executives in the same week\nAbility to translate \"it's not working\" into root cause\nComfortable working on customer sites and in high-stakes technical conversations\nExcellent written and verbal communication in English and Arabic. You can run whiteboard sessions, live troubleshooting, and escalations with customer engineering teams.\nBased in Dubai, or willing to relocate — this is a hybrid role with travel across the UAE and broader GCC\nLegally authorized to work in the UAE, or eligible for sponsorship\n\n\nBonus Points For\n\n\nExperience with AI voice assistants, STT/TTS, or LLM-based conversational systems\nBuilding eval sets for a specific domain\nHands-on production experience with an LLM gateway — LiteLLM, Portkey, Kong AI Gateway, or an in-house OpenAI-compatible proxy — including config-driven model definitions, routing and fallback rules, and virtual key management\nFamiliarity with the open-weight model landscape and the tr",
-      "postedAgo": "18 hours ago",
-      "applicants": "Over 200 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Not Applicable",
-        "Employment type": "Full-time",
-        "Industries": "Software Development"
-      },
-      "detailsFetchedAt": "2026-10-04T07:53:13.985Z",
-      "status": "gone"
-    },
-    {
       "id": "4465542595",
       "title": "Senior Customer Engineer, Sub-Saharan Africa",
       "company": "Cloudflare",
@@ -6860,7 +7133,7 @@
         "Full Stack Developer Node.js | Dubai, United Arab Emirates"
       ],
       "firstSeen": "2026-09-28T06:30:55.239Z",
-      "lastSeen": "2026-12-20T02:10:35.834Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-09-28T06:53:03.446Z",
@@ -6893,34 +7166,6 @@
       "status": "filtered"
     },
     {
-      "id": "4463550510",
-      "title": "AI/HPC/NeoCloud Pre-Sales System Engineer UAE",
-      "company": "Everpure",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-12",
-      "salary": "",
-      "queries": [
-        "Full Stack Developer Node.js | Dubai, United Arab Emirates",
-        "Next.js | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4463550510/",
-      "firstSeen": "2026-10-01T08:27:21.783Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "status": "gone",
-      "detailsFetchedAt": "2026-10-03T07:43:41.056Z",
-      "description": "Everpure (NYSE: P) has evolved from storage pioneer to data platform, closing fiscal 2026 with $3.7 billion in revenue, its first billion-dollar quarter, and accelerating growth into FY27. Our strategic agenda spans the companies defining the next era of technology - hyperscalers, AI labs, the AI hardware supply chain, data platform providers, and the broader AI ecosystem.\n\nThis type of work—work that changes the world—is what the tech industry was founded on. So, if you're ready to seize the endless opportunities and leave your mark, come join us.\n\nTHE ROLE\n\nPowering the METCA AI & Sovereign Cloud Revolution\n\nAs Everpure, we are transcending traditional storage to deliver the Enterprise Data Cloud - a unified architecture engineered to fuel the world’s most ambitious AI, Deep Learning, and HPC projects. The METCA region is a global epicenter for AI infrastructure investment, characterised by massive capital flowing into Tier-1 sovereign GPU clouds (CSPs, Neo-scalers) and enterprise AI factories.\n\nWe are seeking a Battle-Trained, High-Conviction Hunting Systems Engineer (SE) to serve as our technical tip of the spear. This is not a passive, box-pushing relationship management role. You will partner aggressively with an Enterprise Account Executive to target, break into, and land the largest AI infrastructure projects in the market, displacing legacy architectures and securing net-new footprints.\n\nWhat You'll Do\n\n\nExecute High-Impact Hunting: Partner closely with Account Executives to actively map out and break into net-new enterprise accounts, sovereign GPU clouds, and high-performance computing clusters.\nArchitect the AI Factory: Design high-performance, multi-tenant data pipelines. Move beyond basic storage architecture to design full-stack environments, optimising how data nodes interact within massive GPU fabrics.\nDrive Technical Consensus: Lead deep-dive architectural workshops with customer GPU cluster architects while simultaneously translating complex engineering concepts into crisp, ROI-driven narratives for C-level executives.\nOwn the Technical Win: Take absolute control of complex, multi-rack benchmarks, system configurations, and Proof of Value (PoV) exercises to prove Everpure's architectural superiority over the competition.\nMap the Infrastructure Roadmap: Guide customers from initial multi-petabyte deployments through a long-term scaling strategy - architecting solutions where they can seamlessly mix, match, and expand data nodes over time.\nLeverage the Partner Ecosystem: Collaborate actively with strategic alliance partners (e.g., NVIDIA, Cisco, Dell) to ensure Everpure’s dense flash storage is qualified and integrated directly into incoming customer chip allocations.\n\n\nWhat You'll Bring\n\n\nFull-Stack AI/HPC Understanding: Direct experience working alongside GPU cluster architects. You must understand adjacent compute and networking layers, including NVIDIA DGX architectures, InfiniBand, high-speed Ethernet fabrics, and cluster cabling.\nModern Data & Software Fluency: Mastery of high-performance file systems, distributed storage architectures, multi-tenancy requirements, and orchestration tools (such as Slurm or Kubernetes).\nAI Pipeline Competency: Deep understanding of how data flows through modern AI pipelines—from raw ingestion and tokenization to model training, localized RAG (Retrieval-Augmented Generation) deployments, and inference.\nEcosystem Background: Background selling or architecting infrastructure from high-performance scale-out storage builders, scale-out NAS vendors, or cutting-edge AI cloud providers (Neo-scalers/Boutique GPU-as-a-Service providers).\nHunting Instincts: A proven track record of targeting and converting cold prospects into major clients. You are wired to seek out massive, complex structural deals that drive genuine customer value, rather than waiting for inbound requests.\nAdvanced Storytelling & Business Acumen: The ability to take raw, complex supercomputing concepts and frame them with simplicity\nBenchmark & RFP Dominance: Strong experience utilising industry-standard benchmarks and technical validation data to dismantle competitor claims and win highly competitive RFPs/RFIs.\nAgility and Speed: A natural inclination to ramp up rapidly on next-generation engineering rollouts (such as high-density QLC innovations and new architectural frameworks) and immediately position them in the field.\nDeep familiarity with the infrastructure landscape, major players, and sovereign cloud initiatives within the METCA region (specifically UAE and Saudi Arabia, but with an understanding of wider world drivers and Tier-1 projects).\nBS/MS in Computer Science, Computer Engineering, or equivalent deep-field experience in distributed computing/HPC environments.\n\n\n,\n\nWhat You Can Expect From Us\n\n\nInnovation: We celebrate those who think critically, like a challenge, and aspire to be trailblazers.\nGrowth: We give you the space and support to grow along with us and to contribute to something meaningful. We have been named Fortune's Best Workplaces in Technology™, Fortune's Best Workplaces in the Bay Area™, and certified as a Great Place to Work®!\nTeam: We build each other up and set aside ego for the greater good.\n\n\nAnd because we understand the value of bringing your full and best self to work, we offer a variety of perks to manage a healthy balance, including flexible time off, wellness resources, and company-sponsored team events. Check out http://benefits.everpuredata.com/ for more information.\n\nAccommodations And Accessibility\n\nCandidates with disabilities may request accommodations for all aspects of our hiring process. For more on this, contact us at TA-Ops@purestorage.com if you’re invited to an interview.\n\nOur Commitment To a Strong And Inclusive Team\n\nWe’re forging a future where everyone finds their rightful place and where every voice matters. Where uniqueness isn’t just accepted but embraced. That’s why we are committed to fostering the growth and development of every person, cultivating a sense of community through our Employee Resource Groups and advocating for inclusive leadership.\n\nEverpure is proud to be an equal opportunity employer. We do not discriminate based upon race, religion, color, national origin, sex (including pregnancy, childbirth, or related medical conditions), sexual orientation, gender, gender identity, gender expression, transgender status, sexual stereotypes, age, status as a protected veteran, status as an individual with a disability, or any other characteristic legally protected by the laws of the jurisdiction in which you are being considered for hire.\n\nJoin us and bring your best.\n\nBring your bold.\n\nPure and simple.",
-      "postedAgo": "2 days ago",
-      "applicants": "49 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Not Applicable",
-        "Employment type": "Full-time",
-        "Industries": "Computer Hardware Manufacturing and Software Development"
-      }
-    },
-    {
       "id": "4463077684",
       "title": "Senior Customer Engineer, Saudi Arabia",
       "company": "Cloudflare",
@@ -6950,33 +7195,6 @@
       "status": "gone"
     },
     {
-      "id": "4462927247",
-      "title": "Customer Success Manager - AI & Legal Solutions",
-      "company": "Thomson Reuters",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-19",
-      "salary": "",
-      "queries": [
-        "Next.js | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4462927247/",
-      "firstSeen": "2026-10-01T08:27:21.783Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "status": "gone",
-      "detailsFetchedAt": "2026-10-02T08:02:54.331Z",
-      "description": "The Customer Success Manager is essential in driving customer engagement and maximizing product usage, serving as the primary liaison for our customers. This role ensures that customers fully adopt and leverage our solutions to achieve their objectives, deriving maximum value from their investments. Responsibilities include cultivating and maintaining long-lasting customer relationships, developing and executing personalized success plans, and facilitating seamless onboarding and training experiences. A critical focus is placed on closely monitoring adoption trends and usage patterns, and implementing strategies to boost product engagement and satisfaction. Regular check-ins and quarterly reviews are conducted to align with customer goals, while collaboration with sales identifies retention and expansion opportunities. This role also serves as a customer advocate, gathering feedback to influence product development, and partners with internal teams to align customer success with broader business objectives. Success is measured by metrics such as time to first value, customer health scores, and adoption rates of new features.\n\nJob Description\n\nCustomer Success Manager, AI & Legal Solutions (Middle East & Africa)\n\nReady to turn trusted professional-grade AI products into real, measurable outcomes for legal customers across the Middle East and Africa?\n\nThomson Reuters are hiring a Customer Success Manager to own outcomes for a portfolio of customers across the Middle East and Africa using AI solutions, translating business goals into measurable success plans, driving adoption from first value to scaled rollout, and building executive-level relationships that make renewals and expansion a natural next step. You'll combine consultative customer leadership, strong project management, and data-driven execution to embed AI into real legal workflows across markets including the UAE, Saudi Arabia, Qatar, Egypt, South Africa, and Kenya. This role will be based in Dubai, United Arab Emirates.\n\nKey Responsibilities\n\nIn this opportunity as Customer Success Manager, AI & Legal Solutions (Middle East & Africa), you will:\n\n\nBuild and maintain multi-threaded relationships across legal, innovation, KM, IT, and leadership; develop champions and align executive stakeholders on measurable outcomes.\nLead onboarding and implementation end-to-end (entitlements, training, rollout planning), then drive ongoing adoption by embedding CoCounsel into priority legal workflows and practice group routines.\nProactively identify, validate, and scale new use cases; quantify and communicate ROI through agreed success metrics and QBR-style business reviews.\nManage a portfolio spanning international and regional law firms and corporate legal departments across the Middle East and Africa, tailoring adoption approaches to local practice areas, content sets, and regulatory expectations.\nWork effectively across multiple countries, cultures, and time zones, adapting engagement to markets at different stages of legal technology maturity.\nCoordinate with third-party implementation partners and resellers operating in the region to protect delivery quality, timelines, and the customer experience.\nCapture and communicate voice of the customer to relevant TR functions including leadership, strategy, sales, proposition, presales, customer success, marketing and product teams.\nSupport targeted deals by supporting Proofs of Concept and facilitated trials.\nCoordinate cross-functional resolution and maintain proactive communication, timelines, and risk mitigation plans.\nPrepare and deliver project presentations and project status reports to prospects and clients.\n\n\nWhat You'll Own (Outcomes)\n\n\nValue realisation: define success outcomes with each customer, build success plans, and deliver measurable impact (time saved, workflow adoption, matter coverage, user activation).\nAdoption at scale: drive end-user enablement and “day-to-day” usage through role-based training, champions, and repeatable adoption plays.\nCustomer health & renewal readiness: monitor product usage and sentiment, identify risks early, and execute recovery plans to protect retention.\nExpansion signal creation: uncover new use cases, broaden stakeholder alignment, and partner with Sales to progress expansions.\nVoice-of-customer: turn customer insights into actionable feedback for Product, Proposition, and GTM teams.\n\n\nYou're a proactive, metrics-driven Customer Success Manager who can operate credibly with senior legal stakeholders and confidently drive change inside complex organisations. You blend consultative relationship management with structured execution, turning onboarding into adoption, and adoption into measurable outcomes, retention, and growth. You're comfortable working across markets at different stages of maturity. You're a fit for the role of Customer Success Manager, AI & Legal Solutions (Middle East & Africa) if you have the following qualifications.\n\nRequired Qualifications\n\n\n4+ years in Customer Success / Account Management / Implementation in B2B SaaS (or comparable client-facing role), owning onboarding, adoption, and retention outcomes.\nExperience supporting legal customers, or working within a legal or regulated professional services environment (law firm, in-house legal team, legal operations, knowledge management, practice innovation, or legal technology).\nDemonstrated ownership of the customer lifecycle: onboarding, success planning, and retention management.\nCross-functional collaboration and stakeholder engagement, including with channel and implementation partners.\nProduct/technical aptitude: ability to quickly learn AI platforms, translate business goals into use cases, and triage common issues before handoff.\nFluent written and spoken English.\nWillingness to travel regularly across the Middle East and Africa.\n\n\nPreferred Qualifications\n\n\nLegal qualification (e.g., law degree) and/or 3+ years practising in a law firm or in-house legal team.\nPractice innovation, knowledge management, or legal operations experience.\nHands-on experience with legal software or AI-enabled legal solutions.\nExperience operating across the Middle East and Africa, or in comparable emerging and high-growth markets, with a working understanding of local legal markets, regulatory environments, and buying cycles.\nArabic or French language skills.\n\n\nWhat’s in it For You?\n\n\nHybrid Work Model: We’ve adopted a flexible hybrid working environment (2-3 days a week in the office depending on the role) for our office-based roles while delivering a seamless experience that is digitally and physically connected.\nFlexibility & Work-Life Balance: Flex My Way is a set of supportive workplace policies designed to help manage personal and professional responsibilities, whether caring for family, giving back to the community, or finding time to refresh and reset. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve a better work-life balance.\nCareer Development and Growth: By fostering a culture of continuous learning and skill development, we prepare our talent to tackle tomorrow’s challenges and deliver real-world solutions. Our Grow My Way programming and skills-first approach ensures you have the tools and knowledge to grow, lead, and thrive in an AI-enabled future.\nIndustry Competitive Benefits: We offer comprehensive benefit plans to include flexible vacation, two company-wide Mental Health Days off, access to the Headspace app, retirement savings, tuition reimbursement, employee incentive programs, and resources for mental, physical, and financial wellbeing.\nCulture: Globally recognized, award-winning reputation for inclusion and belonging, flexibility, work-life balance, and more. We live by our values: Obsess over our Customers, Compete to Win, Challenge (Y)our Thinking, Act Fast / Learn Fast, and Stronger Together.\nSocial Impact: Make an impact in your communi",
-      "postedAgo": "3 days ago",
-      "applicants": "Over 200 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Not Applicable",
-        "Employment type": "Full-time",
-        "Industries": "Software Development"
-      }
-    },
-    {
       "id": "4462779819",
       "title": "Senior Full Stack Engineer (all genders)",
       "company": "akeno",
@@ -6991,33 +7209,6 @@
       "lastSeen": "2026-12-03T02:18:53.593Z",
       "filterReason": null,
       "status": "gone"
-    },
-    {
-      "id": "4457339528",
-      "title": "Product Designer",
-      "company": "Fuse Energy",
-      "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-09",
-      "salary": "",
-      "queries": [
-        "Next.js | United Arab Emirates"
-      ],
-      "linkedinUrl": "https://www.linkedin.com/jobs/view/4457339528/",
-      "firstSeen": "2026-10-02T08:02:54.331Z",
-      "lastSeen": "2026-11-23T02:14:23.710Z",
-      "filterReason": null,
-      "status": "gone",
-      "detailsFetchedAt": "2026-10-03T07:43:41.056Z",
-      "description": "Fuse Energy is an energy startup on a mission to make energy abundant and affordable, fast. We combine first-principles thinking with cutting-edge technology to build a radically better energy system.\n\nWe've raised over $200M from top-tier investors including Balderton, Lakestar, Accel, Creandum, Lowercarbon, Ribbit, 20VC, Hummingbird and Collaborative Fund, alongside strategic angels including Nico Rosberg and GPs behind Meta, Revolut, Spotify and Uber.\n\nWe're building a fully integrated energy company: developing our own solar, batteries and other generation projects, building our own hardware, improving and developing grid infrastructure, trading power in real time, using AI across the business, and installing distributed energy in homes. By selling directly to consumers we cut out the middleman, lower costs and pass the savings on to our customers.\n\nWe're hiring a Product Designer to shape the products and experiences that make energy abundant. This is an early design hire, so you'll help define the entire roadmap, working directly with our CEO (ex-Revolut) and across engineering, trading and operations. Our design team includes people from Pentagram, Revolut and Arrival. Design leads product here, not PMs.\n\nResponsibilities\n\n\nConsumer products: mobile and web apps that reward users for controlling their usage, balancing grid demand and upgrading their home with solar, batteries and EVs\nPhysical and digital experiences: home energy upgrades, hardware products and home IoT device controls\nBrand expression and identity: define Fuse's visual language across web, mobile, motion and physical products\nHigh-stakes interfaces: internal tools and platforms that manage gigawatts of renewable energy, thousands of installations and millions of customers, built from scratch\nAs we scale, design grid management systems, reward mechanisms and products that do not exist yet\n\n\nRequirements\n\n\n5+ years of experience designing consumer-facing digital products\nStrong craft across typography, colour, composition and UX\nA track record of working end-to-end from initial vision and discovery through to design execution\nYou translate complex systems into interfaces with a logical, modular and re-usable structure that just makes sense\nExcellent written communication skills\nFigma expert (non-negotiable)\nBonus: motion graphics, 3D (C4D, Spline), copywriting or code\n\n\nBenefits\n\n\nCompetitive salary and eligibility for equity\nBiannual bonus scheme\nFully expensed tech to match your needs\nPrivate health insurance\nBreakfast and dinner allowance for office-based employees\n\n\nAs we hire globally, benefits vary by location.",
-      "postedAgo": "1 week ago",
-      "applicants": "77 applicants",
-      "closed": false,
-      "applyUrl": "",
-      "criteria": {
-        "Seniority level": "Not Applicable",
-        "Employment type": "Full-time",
-        "Industries": "Services for Renewable Energy"
-      }
     },
     {
       "id": "4455857244",
@@ -7094,7 +7285,7 @@
       "title": "Senior Software Engineer",
       "company": "Property Finder",
       "location": "Dubai, Dubai, United Arab Emirates",
-      "posted": "2026-11-27",
+      "posted": "2026-12-18",
       "salary": "",
       "queries": [
         "Next.js | United Arab Emirates",
@@ -7102,7 +7293,7 @@
       ],
       "linkedinUrl": "https://www.linkedin.com/jobs/view/4448167718/",
       "firstSeen": "2026-10-01T08:27:21.783Z",
-      "lastSeen": "2026-12-10T02:16:08.973Z",
+      "lastSeen": "2026-12-25T02:11:32.815Z",
       "filterReason": null,
       "status": "active",
       "detailsFetchedAt": "2026-10-03T07:43:41.056Z",
